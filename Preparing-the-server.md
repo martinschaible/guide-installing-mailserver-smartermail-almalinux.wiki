@@ -91,9 +91,25 @@ dnf update
 dnf clean all
 ```
 
+### Rules for nftables
+If you use **nftables** as a firewall, you can use these rules:
+
+```
+# Allow http and https requests
+# ------------------------------------------------------------------------------
+tcp dport {http, https} ct state new accept comment "Allow inbound TCP traffic for websites"
+
+# Allow Access to Mail Services
+# ------------------------------------------------------------------------------
+tcp dport {smtp, 465, 587} accept comment "Allow inbound TCP traffic for EMail - SMTP"
+tcp dport {imap, imaps} accept comment "Allow inbound TCP traffic for EMail - IMAP"
+tcp dport {pop3, pop3s} accept comment "Allow inbound TCP traffic for EMail - POP3"
+```
+
 ### What's missing?
 Now it's time to install the following:
 - Backup
+- Firewall
 - Monitoring client
 - Application Firewall client
 

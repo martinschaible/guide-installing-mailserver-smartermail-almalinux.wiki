@@ -4,7 +4,7 @@ My mail server runs with four cores and 8 GB of RAM, which is ideal for SmarterM
 
 ## Final configuration of AlmaLinux
 
-### Zeit und Zeitzone einstellen
+### Set timezone
 
 Let's check the time zone:
 ```

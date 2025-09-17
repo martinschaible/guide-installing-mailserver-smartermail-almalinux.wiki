@@ -43,25 +43,13 @@ I'm not against the command line. After all, we work with Linux here. But **Midn
 dnf install mc
 ```
 
-### FastFetch
-**Fastfetch** displays basic system information in a nice format.
+I install these nice tools on each server:
+* **Fastfetch** displays basic system information in a nice format.
+* **Htop** displays a dynamic overview of running processes and used system resources.
+*  **Tar** isn't actually preinstalled on AlmaLinux.
 
 ```
-dnf install fastfetch
-```
-
-### Htop
-**Htop** displays a dynamic overview of running processes and used system resources:
-
-```
-dnf install htop
-```
-
-### Tar
-Tar isn't actually preinstalled on AlmaLinux. So let's install it:
-
-```
-dnf install tar
+dnf install fastfetch htop tar
 ```
 
 ### EPEL Repository

@@ -106,3 +106,5 @@ Now the necessary requirements for installing SmarterMail are met:<br>
 :link: [moz://a SSL Configuration Generator](https://ssl-config.mozilla.org/#server=nginx&version=1.27.3&config=intermediate&openssl=3.4.0&guideline=5.7)<br>
 :link: [Nginx Web Server / Directory Structure](https://wiki.debian.org/Nginx/DirectoryStructure)<br><br>
 :link: [Test for modern Internet Standards](https://en.internet.nl)<br>
+
+:link: [SmarterTools: Configure an Alternative Linux Web Server](https://portal.smartertools.com/kb/a3652/configure-an-alternative-linux-web-server-for-smartermail.aspx?KBSearchID=946437)<br>

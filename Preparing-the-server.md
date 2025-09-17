@@ -115,6 +115,9 @@ Now it's time to install the following:
 
 I'll leave these things up to you.
 
+Now we continue with this: We install and configure nginx:
+
+:link: [Midnight Commander](http://midnight-commander.org)<br>
 
 ## Links
 :link: [Midnight Commander](http://midnight-commander.org)<br>

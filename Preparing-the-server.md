@@ -13,17 +13,22 @@ dnf install mc
 ```
 
 ### FastFetch
+**Fastfetch** displays basic system information in a nice format.
 
 ```
 dnf install fastfetch
 ```
 
 ### Htop
+**Htop** displays a dynamic overview of running processes and used system resources:
+
 ```
 dnf install htop
 ```
 
 ### Tar
+Tar isn't actually preinstalled on AlmaLinux. So let's install it:
+
 ```
 dnf install tar
 ```

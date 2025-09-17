@@ -9,4 +9,4 @@ Table of contents:
 :link: [Migration from Windows](migration-from-windows)<br>
 :link: [Updating or Removing SmarterMail](updating-or-removing-smartermail)<br>
 
-It makes sense to install the mail server exactly in the order of the articles.
+:point_right: It makes sense to install the mail server exactly in the order of the articles.

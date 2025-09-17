@@ -88,7 +88,7 @@ server {
 }
 ```
 
-:link: [SmarterTools Knowledge Base: Configure an Alternative Linux Web Server for SmarterMail](https://portal.smartertools.com/kb/a3652/configure-an-alternative-linux-web-server-for-smartermail.aspx)<br>
+:link: [SmarterTools: Configure an Alternative Linux Web Server](https://portal.smartertools.com/kb/a3652/configure-an-alternative-linux-web-server-for-smartermail.aspx?KBSearchID=946437)<br>
 :link: [How to install an SSL certificate on a NGINX server](https://www.ssls.com/knowledgebase/how-to-install-an-ssl-certificate-on-a-nginx-server/)<br>
 
 :link: [Test for modern Internet Standards](https://en.internet.nl)<br>

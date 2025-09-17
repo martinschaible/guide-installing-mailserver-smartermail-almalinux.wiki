@@ -7,26 +7,22 @@ My mail server runs with four cores and 8 GB of RAM, which is ideal for SmarterM
 ### Zeit und Zeitzone einstellen
 
 Prüfen wir die Zeitzone:
-
 ```
 timedatectl
 ```
 
-Diese sollte auf *Europe/Zurich* oder *Europe/Berlin* stehen. Ist dies nicht der Fall, ändern wir die Zeitzone wie folgt:
-
+For me, this should be set to *Europe/Zurich* or *Europe/Berlin*. If this isn't the case, we'll change the time zone as follows:
 ```
 timedatectl set-timezone Europe/Zurich
 ```
 
 ### Set hostname
 Maybe it is necessary to replace the hostname:
-
 ```
 hostnamectl set-hostname servername.mydomain.ch
 ```
 
 Use the following command to check whether the hostname was correctly adopted:
-
 ```
 hostnamectl status
 ```
@@ -34,7 +30,7 @@ hostnamectl status
 ## Installing tools and dependencies
 
 ### Midnight Commander
-
+I'm not against the command line. After all, we work with Linux here. But **Midnight Commander** does make everyday life easier. That's why I always install it:
 ```
 dnf install mc
 ```

@@ -1,0 +1,1 @@
+I assume you've already installed an AlmaLinux 10 image on a VM from your provider. So your server is ready for the first steps.

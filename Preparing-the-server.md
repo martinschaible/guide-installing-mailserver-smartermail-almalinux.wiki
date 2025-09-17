@@ -27,6 +27,14 @@ Use the following command to check whether the hostname was correctly adopted:
 hostnamectl status
 ```
 
+### Set email address of user root
+
+The file `/etc/aliases` must be edited: In the last line, the remark must be removed and the administrator's email address must be entered:
+```
+# Person who should get root's mail
+root:		technik@mydomain.ch
+```
+
 ## Installing tools and dependencies
 
 ### Midnight Commander

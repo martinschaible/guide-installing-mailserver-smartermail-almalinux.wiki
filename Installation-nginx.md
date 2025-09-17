@@ -1,0 +1,108 @@
+## Installation
+
+This raises the question of why **nginx** should be used instead of the included web server of SmarterMail.
+
+* No one has any real experience with **Kestrel**. This web server is part of **ASP.NET Core**.
+* nginx is flexible, and customizations can be made without much headache.
+* nginx can be easily monitored and protected by common application firewalls.
+
+Here we'll configure the basic nginx configuration, which has nothing to do with SmarterMail.
+
+:point_right: This configuration can also be used for other purposes.<br>
+
+Let's start with installing nginx. It's super easy:
+
+```
+dnf install nginx
+```
+
+The service should start automatically at system startup:
+
+```
+systemctl enable nginx
+```
+
+Now we check if the configuration of nginx is correct:
+
+```
+nginx -t
+```
+
+nginx can now be started for the first time. We'll check right away whether everything is OK.
+```
+systemctl start nginx
+systemctl status nginx
+```
+
+## Configuration
+Without measures, an **SSL test** will only result in a **B rating**. Old and weak **ciphers** must be avoided. Therefore, we provide nginx with a list of **current ciphers** and a **modern SSL configuration** with:
+
+```
+# intermediate configuration
+ssl_protocols TLSv1.2 TLSv1.3;
+
+ssl_ciphers 'ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:DHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-CHACHA20-POLY1305';
+
+# Use the server’s cipher preference, not the client’s
+ssl_prefer_server_ciphers on;
+
+# The length of time a client can reuse session parameters
+ssl_session_timeout 1h;
+# Share the cache with all worker processes across cores;
+ssl_session_cache shared:SSL:5m;
+
+# Use a custom strong Diffie-Hellman for handshakes
+# Taken from here: https://github.com/internetstandards/dhe_groups
+ssl_dhparam /etc/ssl/certs/ffdhe4096.pem;
+
+# Elliptic curve for ECDHE: Secure it with an elliptic curve algorithm:
+# Good: secp384r1, secp256r1, x448, and x25519
+# Phase out: secp224r1
+# Insufficient: Other curve
+ssl_ecdh_curve secp384r1;
+```
+
+We save this configuration as a file: `/etc/nginx/conf.d/ssl.conf`. nginx automatically reads this file upon startup.
+
+We still need to generate the **Diffie-Hellman parameter**. But we can skip that step because the generated file isn't good enough. A test would generate this message:
+
+>Web server supports insufficiently secure parameters for Diffie-Hellman key exchange.
+
+I found a [source for downloading](https://github.com/internetstandards/dhe_groups) a suitable file. The `ffdhe4096.pem` file must be downloaded and copied to the `/etc/ssl/certs` folder.
+
+## Directory structure for webiste configurations
+
+We already know the folder `/etc/nginx/conf.d`. Typically, we store everything related to the nginx configuration here. This should be avoided because nginx has clear standards.
+
+There are separate folders for the configuration of websites: The folder `etc/nginx/sites-available` stores the configuration files for each website. This is often referred to as a "server block." nginx **does not know this folder**, which is correct.
+
+To make a website available, or enable it, create a symbolic link in the folder `etc/nginx/sites-available` that points to the server block's configuration file.
+
+It's a bit odd that, unlike other distributions, AlmaLinux does not know the folder `etc/nginx/sites-available`. Therefore, we create the `/etc/nginx/conf.d/sites-available.conf` file with the following content:
+
+```
+# Load configuration files for any server blocks.
+include /etc/nginx/sites-enabled/*.conf;
+```
+
+**This configuration is server-wide, so it applies to all websites.**
+
+Finally, we restart the service and check the status:
+
+```
+systemctl restart nginx
+systemctl status nginx
+```
+
+With this configuration, a [Test for modern Internet Standards](https://en.internet.nl) should pass nicely, with 80 percent achievable.<br>
+:point_right: This test can only be done after the first website has been created.
+
+Now the necessary requirements for installing SmarterMail are met:<br>
+:link: [Installation and Configuration](installation-and-configuration)<br>
+
+## Links
+:link: [Pre-defined DHE groups](https://github.com/internetstandards/dhe_groups)<br>
+:link: [Mapping OpenSSL Cipher Suite Names to RFC Names](https://wildwolf.name/mapping-openssl-cipher-suite-names-to-rfc-names/)<br>
+:link: [moz://a SSL Configuration Generator](https://ssl-config.mozilla.org/#server=nginx&version=1.27.3&config=intermediate&openssl=3.4.0&guideline=5.7)<br>
+:link: [Nginx Web Server / Directory Structure](https://wiki.debian.org/Nginx/DirectoryStructure)<br><br>
+:link: [Test for modern Internet Standards](https://en.internet.nl)<br>

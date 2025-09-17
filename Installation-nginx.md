@@ -70,7 +70,7 @@ We still need to generate the **Diffie-Hellman parameter**. But we can skip that
 
 I found a [source for downloading](https://github.com/internetstandards/dhe_groups) a suitable file. The `ffdhe4096.pem` file must be downloaded and copied to the `/etc/ssl/certs` folder.
 
-## Directory structure for webiste configurations
+## Directory structure for website configurations
 
 We already know the folder `/etc/nginx/conf.d`. Typically, we store everything related to the nginx configuration here. This should be avoided because nginx has clear standards.
 

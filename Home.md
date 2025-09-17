@@ -1,0 +1,1 @@
+## The complete guide for installing SmarterMail on AlmaLinux

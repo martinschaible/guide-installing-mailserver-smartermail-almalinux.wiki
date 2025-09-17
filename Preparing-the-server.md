@@ -6,6 +6,28 @@ My mail server runs with four cores and 8 GB of RAM, which is ideal for SmarterM
 
 ## Installing tools and dependencies
 
+### Midnight Commander
+
+```
+dnf install mc
+```
+
+### FastFetch
+
+```
+dnf install fastfetch
+```
+
+### Htop
+```
+dnf install htop
+```
+
+### Tar
+```
+dnf install tar
+```
+
 ### EPEL Repository
 The EPEL repository is required for installing additional packages and software. EPEL belongs on every server anyway:
 
@@ -34,4 +56,7 @@ dnf clean all
 ```
 
 ## Links
+:link: [Midnight Commander](http://midnight-commander.org)<br>
+:link: [htop](https://wiki.ubuntuusers.de/htop/)<br>
+
 :link: [EPEL Release](https://docs.fedoraproject.org/en-US/epel/)<br>

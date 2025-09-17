@@ -1,4 +1,4 @@
-## The complete guide for installing SmarterMail on AlmaLinux
+## Guide for installing a mail server with SmarterMail on AlmaLinux
 
 Table of contents:
 

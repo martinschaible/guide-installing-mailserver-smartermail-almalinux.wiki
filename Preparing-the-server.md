@@ -115,7 +115,7 @@ Now it's time to install the following:
 
 I'll leave these things up to you.
 
-Now we continue with this: We install and configure nginx:
+Now we continue with this: We install and configure nginx:<br>
 :link: [Installation nginx](Installation-nginx)<br>
 
 ## Links

@@ -6,7 +6,7 @@ My mail server runs with four cores and 8 GB of RAM, which is ideal for SmarterM
 
 ### Zeit und Zeitzone einstellen
 
-Prüfen wir die Zeitzone:
+Let's check the time zone:
 ```
 timedatectl
 ```

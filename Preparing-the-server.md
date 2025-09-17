@@ -4,6 +4,33 @@ My mail server runs with four cores and 8 GB of RAM, which is ideal for SmarterM
 
 ## Final configuration of AlmaLinux
 
+### Zeit und Zeitzone einstellen
+
+Prüfen wir die Zeitzone:
+
+```
+timedatectl
+```
+
+Diese sollte auf *Europe/Zurich* oder *Europe/Berlin* stehen. Ist dies nicht der Fall, ändern wir die Zeitzone wie folgt:
+
+```
+timedatectl set-timezone Europe/Zurich
+```
+
+### Set hostname
+Maybe it is necessary to replace the hostname:
+
+```
+hostnamectl set-hostname servername.mydomain.ch
+```
+
+Use the following command to check whether the hostname was correctly adopted:
+
+```
+hostnamectl status
+```
+
 ## Installing tools and dependencies
 
 ### Midnight Commander

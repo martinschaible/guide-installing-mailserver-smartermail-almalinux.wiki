@@ -3,7 +3,6 @@
 Table of contents:
 
 :link: [Preparing the server](Preparing-the-server)<br>
-:link: [Installation Firewall](Installation-Firewall)<br>
 :link: [Installation nginx](Installation-nginx)<br>
 :link: [Installation SmarterMail](Installation-SmarterMail)
 

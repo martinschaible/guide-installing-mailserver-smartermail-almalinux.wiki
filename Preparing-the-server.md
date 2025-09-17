@@ -91,6 +91,15 @@ dnf update
 dnf clean all
 ```
 
+### What's missing?
+Now it's time to install the following:
+- Backup
+- Monitoring client
+- Application Firewall client
+
+I'll leave these things up to you.
+
+
 ## Links
 :link: [Midnight Commander](http://midnight-commander.org)<br>
 :link: [htop](https://wiki.ubuntuusers.de/htop/)<br>

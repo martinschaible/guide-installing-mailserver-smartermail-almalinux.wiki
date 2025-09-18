@@ -27,7 +27,7 @@ We can see the result right away:
 nft list ruleset
 ```
 
-Better: The rule sets can be conveniently read in a text file:
+Better: The rule set can be conveniently read in a text file:
 ```
 nft list ruleset >/tmp/ruleset.txt
 ```

@@ -45,6 +45,37 @@ I'm not against the command line. After all, we work with Linux here. But **Midn
 dnf install mc
 ```
 
+### Cockpit
+This cool administration tool offers a little convenience for some tasks via the WebUI. It's worth installing Cockpit.
+
+Installing Cockpit is very easy:
+```
+dnf install cockpit
+```
+
+The Cockpit service should start automatically when the system starts:
+```
+systemctl enable cockpit.socket
+```
+
+To allow the administrator to log in, this must be allowed in the file `/etc/cockpit/disallowed-users`:
+
+```
+# List of users which are not allowed to login to Cockpit
+root
+```
+
+Zum Schluss muss noch ein gültiges Zertifikat in den Ordner `/etc/cockpit/ws-certs.d` kopiert werden.
+
+Nun starten wir den Dienst starten und prüfen ihn gleich:
+
+```
+systemctl start cockpit
+systemctl status cockpit
+```
+
+The website should now be accessible at `https://<hostname>:9090`.
+
 I install these nice tools on each server:
 * **Fastfetch** displays basic system information in a nice format.
 * **Htop** displays a dynamic overview of running processes and used system resources.

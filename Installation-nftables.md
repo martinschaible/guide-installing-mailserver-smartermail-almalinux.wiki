@@ -33,6 +33,23 @@ nft list ruleset >/tmp/ruleset.txt
 ### Apply rule set at startup
 
 ### Log Rotate
+Finally, we create the file `/etc/lograte.d/nftables` with the following content:
 
+```
+var/log/nftables/*log
+{
+    daily
+    rotate 10
+    daily
+    missingok
+    notifempty
+    compress
+    postrotate
+        invoke-rc.d rsyslog rotate > /dev/null
+    endscript
+}
+```
+
+🧯 Unfortunately, this isn't working as intended yet, but CSI nftables will soon examine the crime scene.
 
 :point_right: Of course, you can use **firewalld** or any other firewall.

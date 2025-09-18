@@ -3,6 +3,7 @@
 Table of contents:
 
 :link: [Preparing the server](Preparing-the-server)<br>
+:link: [Installation nftables](Installation-nftables)<br>
 :link: [Installation nginx](Installation-nginx)<br>
 
 :link: [Configuration Proxy for SmarterMail](Configuration-Proxy-for-SmarterMail)<br>

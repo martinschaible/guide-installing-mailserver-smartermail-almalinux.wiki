@@ -13,12 +13,26 @@ systemctl start nftables
 systemctl status nftables
 ```
 
-### Konfiguration
+## Configuration
 The firewall requires a **rule set**. Since I use **nftables** on all servers, I standardized the rules and stored them in different files. I left the original rules untouched:
 
 *
 *
 
+
+We can see the result right away:
+```
+nft list ruleset
+```
+
+Better: The rule sets can be conveniently read in a text file:
+```
+nft list ruleset >/tmp/ruleset.txt
+```
+
+### Apply rule set at startup
+
+### Log Rotate
 
 
 :point_right: Of course, you can use **firewalld** or any other firewall.

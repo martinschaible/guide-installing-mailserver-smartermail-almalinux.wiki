@@ -1,6 +1,8 @@
 I assume you've already installed an **AlmaLinux 10** image on a VM from your provider. So your server is ready for the first steps.
 
-My mail server runs with four cores and 8 GB of RAM, which is ideal for SmarterMail and Rspamd. The disk is 80 GB in size. The mail domain data is stored on an attached volume.
+My mail server runs with four cores and 8 GB of RAM, which is good enough for SmarterMail and Rspamd. I completely misjudged Rspamd: its resource consumption is incredibly low.
+
+:boom: I don't store the email domain data on the hard drive, but rather on an attached volume. This allows me to easily resize it as needed while still keeping costs under control.
 
 ## Final configuration of AlmaLinux
 

@@ -59,11 +59,11 @@ systemctl enable cockpit.socket
 ```
 
 To allow the administrator to log in, this must be allowed in the file `/etc/cockpit/disallowed-users`.
-Activate **root** by removing the comment character:
+Activate **root** by adding the comment character:
 
 ```
 # List of users which are not allowed to login to Cockpit
-root
+#root
 ```
 
 Zum Schluss muss noch ein gültiges Zertifikat in den Ordner `/etc/cockpit/ws-certs.d` kopiert werden.

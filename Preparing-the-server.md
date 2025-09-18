@@ -58,7 +58,8 @@ The Cockpit service should start automatically when the system starts:
 systemctl enable cockpit.socket
 ```
 
-To allow the administrator to log in, this must be allowed in the file `/etc/cockpit/disallowed-users`:
+To allow the administrator to log in, this must be allowed in the file `/etc/cockpit/disallowed-users`.
+Activate **root** by removing the comment character:
 
 ```
 # List of users which are not allowed to login to Cockpit

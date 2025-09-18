@@ -1,5 +1,7 @@
 **nftables** is already preinstalled on AlmaLinux 10. We only need to configure it.
 
+:point_right: Of course, you can use **firewalld** or any other firewall.<br>
+
 The service should start automatically when the system starts:
 
 ```
@@ -52,4 +54,3 @@ var/log/nftables/*log
 
 🧯 Unfortunately, this isn't working as intended yet, but CSI nftables will soon examine the crime scene.
 
-:point_right: Of course, you can use **firewalld** or any other firewall.

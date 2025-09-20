@@ -54,3 +54,5 @@ var/log/nftables/*log
 
 🧯 Unfortunately, this isn't working as intended yet, but CSI nftables will soon examine the crime scene.
 
+Now we continue with this: We install and configure **nginx**:<br>
+:link: [Installation nginx](Installation-nginx)<br>

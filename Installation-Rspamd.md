@@ -2,7 +2,7 @@
 
 :point_right: Remember that the [EPEL repository](Preparing-the-server#epel-repository) must be installed beforehand.
 
-## Redis
+### Redis
 Rspamd uses **Redis** as a storage for non-volatile data. Let's install Redis now:
 
 ```  
@@ -34,5 +34,5 @@ Finally ping should answer us with a nice PONG:
 redis-cli ping
 ```
 
-### Links
+## Links
 :link: [Redis](https://redis.io)<br>

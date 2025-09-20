@@ -40,6 +40,12 @@ Finally ping should answer us with a nice PONG:
 ```
 redis-cli ping
 ```
+
+Let’s see the version of Redis:
+```
+redis-server --version
+```
+
 ## Next
 :boom: The very last step: **Rspamd **must be enabled in **SmarterMail**:<br>
 :link: [Enabling Rspamd in SmarterMail](Enabling-Rspamd-in-SmarterMail)<br>

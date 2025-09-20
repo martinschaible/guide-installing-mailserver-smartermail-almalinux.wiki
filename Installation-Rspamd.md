@@ -33,6 +33,9 @@ Finally ping should answer us with a nice PONG:
 ```
 redis-cli ping
 ```
+## Next
+:boom: The very last step: **Rspamd **must be enabled in **SmarterMail**:<br>
+:link: [Enabling Rspamd in SmarterMail](Enabling-Rspamd-SmarterMail)<br>
 
 ## Links
 :link: [Redis](https://redis.io)<br>

@@ -17,4 +17,4 @@ We have now reached the end of this guide.
 That's all folks!
 
 ### Back to overview:
-:link: [Table of contents](/wiki)
+:link: [Table of contents]()

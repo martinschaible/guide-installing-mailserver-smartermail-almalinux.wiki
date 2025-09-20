@@ -116,6 +116,8 @@ dnf update
 dnf clean all
 ```
 
+:herb: My old Windows trauma now suggests restarting the server.<br>
+
 ### What's missing?
 Now it's time to install the following:
 - Backup

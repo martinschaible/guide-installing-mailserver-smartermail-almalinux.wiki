@@ -2,7 +2,7 @@ This part is very easy. Login to your SmarterMail Server as an administrator, ch
 
 ### Rspamd is installed locally:
 ✏️ Enter *name* for this server. Use, eg. **Local Rspamd**.<br>
-✏️ Enter *Rspamd Server Address*. Use **127.0.0.1**<br>
+✏️ Enter *Rspamd Server Address*. Use **http:\//127.0.0.1:11334**<br>
 
 ### Rspamd is installed on a remote server:
 ✏️ Enter *name* for this server. I use the DNS name of my Rspamd Server, eg. **rspamd.mydomain.ch**.<br>
@@ -11,8 +11,6 @@ This part is very easy. Login to your SmarterMail Server as an administrator, ch
 ✏️ Enter *Checkv2 Endpoint*, which is **/checkv2**<br>
 ✏️ Enter *Learnspam Endpoint*, which is **/learnspam**<br>
 ✏️ Enter *Learnham Endpoint*, which is **/learnham**<br>
-
-:boom: Hello Linux: If Rspamd is running on the *same server* as SmarterMail, the *Rspamd server address* is: **http:\//127.0.0.1:11334**. There's no need to go through the proxy. 
 
 Save this configuration.
 

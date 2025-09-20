@@ -1,6 +1,6 @@
 I know you back up your servers daily. Perhaps you'd like to back up some important folders specifically.
 
-Here's a list of the important folders:
+Here's a list of the important file and folders:
 
 ## SmarterMail
 :floppy_disk: Configuration files in **/etc/smartermail**<br>

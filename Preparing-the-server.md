@@ -124,8 +124,8 @@ Now it's time to install the following:
 
 I'll leave these things up to you.
 
-Now we continue with this: We install and configure nginx:<br>
-:link: [Installation nginx](Installation-nginx)<br>
+We need a firewall. LEt's got to the installation of **nftables**:<br>
+:link: [Installation nftables](Installation-nftables)<br>
 
 ## Links
 :link: [Midnight Commander](http://midnight-commander.org)<br>

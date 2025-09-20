@@ -19,7 +19,3 @@ Here's a list of the important folders:
 ## System
 :file_folder: Configuration files in **/etc/nginx/conf.d**<br>
 :file_folder: Configuration files in **/etc/nginx/sites-available**<br>
-
-We have now reached the end of this guide.
-
-That's all folks!

@@ -124,7 +124,8 @@ Now it's time to install the following:
 
 I'll leave these things up to you.
 
-We need a firewall. Let's got to the installation of **nftables**:<br>
+## Next
+:boom: We need a firewall. Let's got to the installation of **nftables**:<br>
 :link: [Installation nftables](Installation-nftables)<br>
 
 ## Links

@@ -18,6 +18,7 @@ Table of contents:
 :link: [Enabling Rspamd in SmarterMail](Enabling-Rspamd-SmarterMail)<br>
 
 :link: [What to Backup](What-to-Backup)<br>
+:link: [What to Monitor](What-to-Monitor)<br>
 
 :point_right: It makes sense to install the mail server exactly in the order of the articles.
 

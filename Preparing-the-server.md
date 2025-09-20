@@ -89,7 +89,7 @@ dnf install fastfetch htop tar
 
 ### EPEL Repository
 The EPEL repository is required for installing additional packages and software.
-**SmarterMail** and **Rspamd **require packages available in this repository.
+**SmarterMail** and **Rspamd ** require packages available in this repository.
 The EPEL Repository belongs on every server anyway. Let's install it:
 
 ```

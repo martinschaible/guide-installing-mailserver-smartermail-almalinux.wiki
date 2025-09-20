@@ -66,9 +66,9 @@ Activate **root** by adding the comment character:
 #root
 ```
 
-Zum Schluss muss noch ein gültiges Zertifikat in den Ordner `/etc/cockpit/ws-certs.d` kopiert werden.
+Finally, a **valid certificate* must be copied to the folder `/etc/cockpit/ws-certs.d`.
 
-Nun starten wir den Dienst starten und prüfen ihn gleich:
+Now we start the service and check it right away:
 
 ```
 systemctl start cockpit
@@ -87,7 +87,9 @@ dnf install fastfetch htop tar
 ```
 
 ### EPEL Repository
-The EPEL repository is required for installing additional packages and software. EPEL belongs on every server anyway:
+The EPEL repository is required for installing additional packages and software.
+**SmarterMail** and **Rspamd **require packages available in this repository.
+The EPEL Repository belongs on every server anyway. Let's install it:
 
 ```
 dnf install epel-release

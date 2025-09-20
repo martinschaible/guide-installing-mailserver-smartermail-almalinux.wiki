@@ -5,10 +5,11 @@ This raises the question of why **nginx** should be used instead of the included
 * No one has any real experience with **Kestrel**. This web server is part of **ASP.NET Core**.
 * nginx is flexible, and customizations can be made without much headache.
 * nginx can be easily monitored and protected by common application firewalls.
+* If **Rspamd **is running on the same server, **nginx must be used anyway**. Rspamd also requires a proxy.
 
-Here we'll configure the basic nginx configuration, which has nothing to do with SmarterMail.
+Here we'll configure the basic nginx configuration, which has nothing to do with SmarterMail or Rspamd.
 
-:point_right: This configuration can also be used for other purposes.<br>
+:point_right: The goal is a good and modern basic configuration.<br>
 
 Let's start with installing nginx. It's super easy:
 

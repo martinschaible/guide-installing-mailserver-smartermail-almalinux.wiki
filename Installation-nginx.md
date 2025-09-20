@@ -97,8 +97,9 @@ systemctl status nginx
 With this configuration, a [Test for modern Internet Standards](https://en.internet.nl) should pass nicely, with 80 percent achievable.<br>
 :point_right: This test can only be done after the first website has been created.
 
-Now the necessary requirements for installing SmarterMail are met:<br>
-:link: [Installation and Configuration](installation-and-configuration)<br>
+## Next
+:boom: nginx is ready and we create a proxy for the **SmarterMail WebMail**:<br>
+:link: [Configuration Proxy for SmarterMail](Configuration-Proxy-for-SmarterMail)<br>
 
 ## Links
 :link: [Pre-defined DHE groups](https://github.com/internetstandards/dhe_groups)<br>

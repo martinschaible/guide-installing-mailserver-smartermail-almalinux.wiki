@@ -3,16 +3,16 @@ I know you back up your servers daily. Perhaps you'd like to back up some import
 Here's a list of the important folders:
 
 ## SmarterMail
-:file_folder: Configuration files in **/etc/smartermail**<br>
-:file_folder: Certificates in **/var/lib/smartermail**<br>
+:floppy_disk: Configuration files in **/etc/smartermail**<br>
+:floppy_disk: Certificates in **/var/lib/smartermail**<br>
 
 :point_right: Rspamd stores it's stuff in **.json**-files<br>
 
 ## Rspamd
-:file_folder: Configuration files in **/etc/rspamd/local.d**<br>
-:file_folder: Configuration files in **/etc/rspamd/override.d**<br>
-:file_folder: Runtime data and some settings in **/var/lib/rspamd**<br>
-:file_folder: Redis Database in **/var/lib/redis**<br>
+:floppy_disk: Configuration files in **/etc/rspamd/local.d**<br>
+:floppy_disk: Configuration files in **/etc/rspamd/override.d**<br>
+:floppy_disk: Runtime data and some settings in **/var/lib/rspamd**<br>
+:floppy_disk: Redis Database in **/var/lib/redis**<br>
 
 :point_right: Rspamd stores it's stuff in **.conf** and **.inc**-files<br>
 

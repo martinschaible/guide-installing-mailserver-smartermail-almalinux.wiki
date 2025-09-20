@@ -15,6 +15,3 @@ Here's a list of the important folders:
 We have now reached the end of this guide.
 
 That's all folks!
-
-### Back to overview:
-:link: [Table of contents](wiki)

@@ -1,6 +1,6 @@
 It's sometimes astonishing how the topic of monitoring is neglected or ignored.
 
-:boom: A mail server must be monitored. Period.
+:boom: **A mail server must be monitored**. Period.
 
 Old text:
 What happens, if Rspamd fails? Probably the spool folder from SmarterMail will overflow.

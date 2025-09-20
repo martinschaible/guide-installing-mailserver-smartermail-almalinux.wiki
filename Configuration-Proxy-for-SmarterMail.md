@@ -1,9 +1,11 @@
 ## Proxy with nginx
-The proxy configuration from SmarterTools works nicely and is complete. I only tweaked a few minor details:
+The proxy configuration from SmarterTools works nicely and is complete. I tweaked a few minor details:
 * The path to the certificates
 * The path to the web server logs.
-* We never ever add stuff directly in the file `/etc/nginx/nginx.conf`. There is a much cooler way to add stuff to the nginx configuration.
+* Exclude Bots and crawlers.
 * I've adjusted the order as we do in other projects. However, this is purely cosmetic.
+
+:boom: We never ever add stuff directly in the file `/etc/nginx/nginx.conf`. There is a much cooler way to add stuff to the nginx configuration.<br>
 
 ```
 server { 

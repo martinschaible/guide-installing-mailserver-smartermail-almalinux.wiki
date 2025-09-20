@@ -1,4 +1,7 @@
 ## Installing dependencies
+
+:point_right: Remember that the [EPEL repository](Preparing-the-server#epel-repository) must be installed beforehand.
+
 SmarterMail, or .NET, requires **libicu**, a library for **International Components for Unicode**:
 
 ```

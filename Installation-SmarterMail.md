@@ -86,9 +86,9 @@ This has the advantage that the next time you start the SmarterMail service, a *
 
 ### Disabling ClamAV
 
-
-The installation and configuration phase is over. Now comes the final act: the data transfer and the final switchover: <br>
-:link: [Migration from Windows](migration-from-windows)<br>
+## Next
+:bomb: We'll be there soon, but the blacklists definitely need to be adjusted and expanded: <br>
+:link: [RBLs and URIBLs](RBLs-and-URIBLs)<br>
 
 ## Links
 :link: [Wikipedia: International Components for Unicode](https://en.wikipedia.org/wiki/International_Components_for_Unicode)<br>

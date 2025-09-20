@@ -5,9 +5,16 @@
 ### Redis
 Rspamd uses **Redis** as a storage for non-volatile data. Let's install Redis now:
 
-```  
+```
 dnf install redis
 ```
+Maybe you just experienced an oopsy moment: The redis package was not found. That happened to me. Apparently, the Redis package is no longer available in the **EPEL repository**, but in the optional **AlmaLinux Release Devel repository**.
+
+```
+dnf install almalinux-release-devel
+```
+
+I have no idea why this is happening. All the Redis installation guides on AlmaLinux 10 fail to mention this and assume that the Redis package is present in the EPEL repository. Well, that's how the installation works.
 
 Redis must start automatically after a system start:
 

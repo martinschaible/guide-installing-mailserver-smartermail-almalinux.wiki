@@ -59,6 +59,11 @@ SEM URIBL fresh
 | SEM-URI | uribl.spameatingmonkey.net | 127.0.0.2 | 5 - 15 |  |
 | URIBL Black | multi.uribl.com | 127.0.0.2<br>127.0.0.4<br>127.0.0.8 | 15<br>5<br>10 | |
 
+
+## Next
+:boom: The installation and configuration phase is over. Now comes the final act: the data transfer and the final switchover: <br>
+:link: [Migration from Windows](migration-from-windows)<br>
+
 ### Links
 :link: [Blacklist Performance Monitor](https://www.intra2net.com/de/support/antispam/index.php_sort=accuracy_order=desc.html)<br>
 :link: [SmarterTools: Recommended SPAM Settings](https://portal.smartertools.com/kb/a2734/recommended-spam-settings.aspx)

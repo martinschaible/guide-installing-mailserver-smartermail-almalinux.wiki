@@ -15,7 +15,7 @@ Table of contents:
 :link: [Configuration Proxy for Rspamd](Configuration-Proxy-for-Rspamd)<br>
 :link: [Installation Rspamd](Installation-Rspamd)<br>
 
-:link: [Enabling Rspamd in SmarterMail](Enabling-Rspamd-SmarterMail)<br>
+:link: [Enabling Rspamd in SmarterMail](Enabling-Rspamd-in-SmarterMail)<br>
 
 :link: [What to Backup](What-to-Backup)<br>
 :link: [What to Monitor](What-to-Monitor)<br>

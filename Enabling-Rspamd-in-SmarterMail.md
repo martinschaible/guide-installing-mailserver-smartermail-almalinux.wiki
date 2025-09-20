@@ -1,7 +1,13 @@
 This part is very easy. Login to your SmarterMail Server as an administrator, choose "Antispam" and click on "New Server" at *Remote Rspam Servers*.
 
-✏️ Enter *name* for this server. I used the DNS name of my Rspamd Server, eg. **rspamd.mydomain.ch**.<br>
+### Rspamd is installed locally:
+✏️ Enter *name* for this server. Use, eg. **Local Rspamd**.<br>
+✏️ Enter *Rspamd Server Address*. Use **127.0.0.1**<br>
+
+### Rspamd is installed on a remote server:
+✏️ Enter *name* for this server. I use the DNS name of my Rspamd Server, eg. **rspamd.mydomain.ch**.<br>
 ✏️ Enter *Rspamd Server Address*. Add the full address of the server like: **https:\//rspamd.mydomain.ch**<br>
+
 ✏️ Enter *Checkv2 Endpoint*, which is **/checkv2**<br>
 ✏️ Enter *Learnspam Endpoint*, which is **/learnspam**<br>
 ✏️ Enter *Learnham Endpoint*, which is **/learnham**<br>

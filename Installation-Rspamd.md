@@ -41,13 +41,15 @@ systemctl status valkey
 Finally ping should answer us with a nice PONG:
 
 ```
-redis-cli ping
+valkey-cli ping
 ```
 
-Let’s see the version of Redis:
+Let’s see the version of Valkey:
 ```
-redis-server --version
+valkey-server --version
 ```
+
+It should retrun Version **8.0.x** (September 2025).
 
 ## Next
 :boom: The very last step: **Rspamd **must be enabled in **SmarterMail**:<br>

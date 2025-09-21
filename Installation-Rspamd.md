@@ -34,8 +34,8 @@ supervised systemd
 Let's now start Valkey and check the status:
 
 ```
-systemctl valkey valkey
-systemctl valkey valkey
+systemctl start valkey
+systemctl status valkey
 ```
 
 Finally ping should answer us with a nice PONG:

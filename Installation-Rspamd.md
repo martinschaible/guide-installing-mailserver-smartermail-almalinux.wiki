@@ -31,11 +31,11 @@ The general setting `supervised` needs to be changed from `no` to `systemd`. The
 supervised systemd
 ```
 
-Let's now start Redis and check the status:
+Let's now start Valkey and check the status:
 
 ```
-systemctl start redis
-systemctl status redis
+systemctl valkey valkey
+systemctl valkey valkey
 ```
 
 Finally ping should answer us with a nice PONG:
@@ -54,4 +54,4 @@ redis-server --version
 :link: [Enabling Rspamd in SmarterMail](Enabling-Rspamd-in-SmarterMail)<br>
 
 ## Links
-:link: [Redis](https://redis.io)<br>
+:link: [Valkey](https://valkey.io)<br>

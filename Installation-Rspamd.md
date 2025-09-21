@@ -5,7 +5,7 @@
 ### Valkey
 Rspamd uses **Redis** as a storage for non-volatile data.
 
-:boom: Because of License change (non OpenSource), **redis **was replaced by **valkey **(an OpenSource fork) in **AlmaLinux 10**.
+:boom: Because of License change (non OpenSource), **redis** was replaced by **valkey** (an OpenSource fork) in **AlmaLinux 10**.
 
 To install valkey, the optional repository **AlmaLinux Release Devel repository** must first be installed:
 

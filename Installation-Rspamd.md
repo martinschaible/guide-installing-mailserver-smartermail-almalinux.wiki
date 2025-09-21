@@ -2,24 +2,27 @@
 
 :point_right: Remember that the [EPEL repository](Preparing-the-server#epel-repository) must be installed beforehand.
 
-### Redis
-Rspamd uses **Redis** as a storage for non-volatile data. Let's install Redis now:
+### Valkey
+Rspamd uses **Redis** as a storage for non-volatile data.
 
-```
-dnf install redis
-```
-Maybe you just experienced an oopsy moment: The redis package was not found. That happened to me. Apparently, the Redis package is no longer available in the **EPEL repository**, but in the optional **AlmaLinux Release Devel repository**.
+:boom: Because of License change (non OpenSource), **redis **was replaced by **valkey **(an OpenSource fork) in **AlmaLinux 10**.
+
+To install valkey, the optional repository **AlmaLinux Release Devel repository** must first be installed:
 
 ```
 dnf install almalinux-release-devel
 ```
 
-I have no idea why this is happening. All the Redis installation guides on AlmaLinux 10 fail to mention this and assume that the Redis package is present in the EPEL repository. Well, that's how the installation works.
+Now we are ready to install valkey:
+```
+dnf install valkey
+dnf install valkey-compat-redis
+```
 
-Redis must start automatically after a system start:
+Valkey must start automatically after a system start:
 
 ```
-systemctl enable redis
+systemctl enable valkey
 ```
 
 The general setting `supervised` needs to be changed from `no` to `systemd`. The can be changed in the file `/etc/redis.conf`.

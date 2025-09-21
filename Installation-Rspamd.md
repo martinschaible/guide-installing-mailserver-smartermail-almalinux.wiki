@@ -49,7 +49,7 @@ Let’s see the version of Valkey:
 valkey-server --version
 ```
 
-It should retrun Version **8.0.x** (September 2025).
+It should return Version **8.0.x** (September 2025).
 
 ## Next
 :boom: The very last step: **Rspamd **must be enabled in **SmarterMail**:<br>

@@ -199,7 +199,7 @@ So far so good.
 We've already created and configured the proxy for Rspamd. The admin area should be accessible.
 
 ## Next
-:boom: The very last step: **Rspamd** must be enabled in **SmarterMail**:<br>
+:loudspeaker: The very last step: **Rspamd** must be enabled in **SmarterMail**:<br><br>
 :link: [Enabling Rspamd in SmarterMail](Enabling-Rspamd-in-SmarterMail)<br>
 
 ## Links

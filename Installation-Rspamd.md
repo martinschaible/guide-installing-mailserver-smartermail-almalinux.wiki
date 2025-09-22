@@ -86,10 +86,32 @@ The product should start at startup of the server:
 systemctl enable rspamd
 ```
 
-:point_up: Before we start Rspamd for the first time, we need to provide a suitable configuration.
+:point_right: Before we start Rspamd for the first time, we need to provide a suitable configuration.
 
 ## Configuration Rspamd
+* Originally the **timeout** is set to 1 second and the numbers of sockets is set to 16.
+* We increase the values ​​for **dns_max_requests** from 64 to 128.
+* We increase the values ​​for the **task_timeout** from 8 to 60 seconds.
 
+Create this file `/etc/rspamd/local.d/options.inc` and add the content:
+
+```
+# Increasing timeout and sockets
+# ------------------------------------------------------------------------------
+# -> Restart Rspamd and check the settings with:
+
+# "rspamadm configdump -m"
+# "rspamadm configdump > /etc/rspamd/configdump.txt"
+
+dns_max_requests = 128;
+
+dns {
+    timeout = 30s;
+    sockets = 32;
+    retransmits = 5;
+}
+
+task_timeout = 60s;
 
 ## Next
 :boom: The very last step: **Rspamd** must be enabled in **SmarterMail**:<br>

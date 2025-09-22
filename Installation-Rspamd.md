@@ -140,6 +140,14 @@ Create the file `/etc/rspamd/local.d/worker-controller.inc` and enter the passwo
 password = "$1$jhicbyeuiktgikkks7in6mecr5bycmok$boniuegw5zfc77pfbqf14bjdxmzd3yajnngwdekzwhjk1daqjixb";
 ```
 
+Rspamd talks with the mailserver over the same URL like the WebGUI. We have add the IP address of the mail server as secure IP address to the file `/etc/rspamd/local.d/worker-controller.inc`:
+
+```
+secure_ip = "127.0.0.1, xxx.xxx.xxx.xxx";
+```
+
+:point_right: If RSpamd is installed **on the same server** as SmarterMail, this step is not necessary. The Communication occurs directly and without the proxy.
+
 ## First Start!
 Let's start Rspamd and see what happens.<br>
 :arrow_right: After starting, check the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.

@@ -187,6 +187,13 @@ Rspamd dumps some results:
 {"is_skipped":false,"score":15.0,"required_score":500.0,"action":"add header","thresholds":{"reject":500.0,"add header":6.0,"greylist":4.0},"symbols":{"COMPLETELY_EMPTY":{"name":"COMPLETELY_EMPTY","score":15.0,"metric_score":15.0}},"messages":{},"time_real":0.009913,"milter":{"remove_headers":{"X-Rspamd-Queue-Id":0,"X-Spamd-Result":0,"X-Rspamd-Action":0,"X-Spam":0,"X-Rspamd-Server":0},"add_headers":{"X-Rspamd-Action":{"value":"add header","order":-1},"X-Rspamd-Server":{"value":"rspamd.mydomain.ch","order":-1},"X-Spamd-Result":{"value":"default: False [15.00 / 500.00];\r\n\tCOMPLETELY_EMPTY(15.00)[]","order":-1}}}}
 ```
 
+We now check whether the WebUI responds:
+```
+curl 127.0.0.1:11334
+```
+
+As a result we see the HTML markup of the website.
+
 So far so good.
 
 We've already created and configured the proxy for Rspamd. The admin area should be accessible.

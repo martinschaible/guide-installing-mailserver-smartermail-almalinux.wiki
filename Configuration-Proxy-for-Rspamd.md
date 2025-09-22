@@ -49,8 +49,8 @@ systemctl start nginx
 ```
 
 ## Next
-:boom: Rspamd can now be installed and configured: <br>
-:link: [Installation Rspamd](Installation-Rspamd)<br>
+:boom: Now the necessary requirements for **installing SmarterMail** are met:<br>
+:link: [Installation SmarterMail](Installation-SmarterMail)<br>
 
 ## Links:
 :link: [Rspamd Documentation](https://docs.rspamd.com)

@@ -53,4 +53,4 @@ systemctl start nginx
 :link: [Installation Rspamd](Installation-Rspamd)<br>
 
 ## Links:
-:link: [Rspamd Documentation](https://rspamd.com/doc/quickstart.html#setting-up-the-webui)
+:link: [Rspamd Documentation](https://docs.rspamd.com)

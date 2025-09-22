@@ -87,7 +87,7 @@ This has the advantage that the next time you start the SmarterMail service, a *
 ### Disabling ClamAV
 
 ## Next
-:boom: We'll be there soon, but the blacklists definitely need to be adjusted and expanded: <br>
+:loudspeaker: We'll be there soon, but the blacklists definitely need to be adjusted and expanded: <br><br>
 :link: [RBLs and URIBLs](RBLs-and-URIBLs)<br>
 
 ## Links

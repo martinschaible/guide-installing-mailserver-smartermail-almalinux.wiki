@@ -1,6 +1,6 @@
-## Installing dependencies
+## Installation dependencies
 
-:point_right: Remember that the [EPEL repository](Preparing-the-server#epel-repository) must be installed beforehand.
+:point_right: Remember that the [EPEL repository](Preparing-the-server#epel-repository) must be installed beforehand. 
 
 ### Valkey
 Rspamd uses **Redis** as a storage for non-volatile data.
@@ -50,6 +50,46 @@ valkey-server --version
 ```
 
 It should return Version **8.0.x** (September 2025).
+
+## Installation Rspamd
+The installation itself is quite simple. We will install the latest stable version of **Rspamd** from its official repository.
+First we need to download the product. Depending the OS you use, this page should be read: [Rspamd Downloads](https://www.rspamd.com/downloads.html).
+
+For **AlmaLinux 10** we continue with this:
+
+```
+curl https://rspamd.com/rpm-stable/centos-10/rspamd.repo > /etc/yum.repos.d/rspamd.repo
+rpm --import https://rspamd.com/rpm-stable/gpg.key
+```
+
+This is the content of the file `/etc/yum.repos.d/rspamd.repo`:
+
+```
+[rspamd]
+name=Rspamd stable repository
+baseurl=http://rspamd.com/rpm-stable/centos-10/$basearch
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=http://rspamd.com/rpm/rspamd.asc
+```
+
+The installation can be started:
+
+```
+dnf install rspamd
+```
+
+The product should start at startup of the server:
+
+```
+systemctl enable rspamd
+```
+
+:point_up: Before we start Rspamd for the first time, we need to provide a suitable configuration.
+
+## Configuration Rspamd
+
 
 ## Next
 :boom: The very last step: **Rspamd** must be enabled in **SmarterMail**:<br>

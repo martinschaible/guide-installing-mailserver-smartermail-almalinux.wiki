@@ -10,6 +10,8 @@ Here's a list of the important file and folders:
 
 ## Rspamd
 :floppy_disk: Configuration files in **/etc/rspamd/local.d**<br>
+:floppy_disk: Map files in **/etc/rspamd/maps.d**<br>
+:floppy_disk: Module files in **/etc/rspamd/modules.d**<br>
 :floppy_disk: Configuration files in **/etc/rspamd/override.d**<br>
 :floppy_disk: Runtime data and some settings in **/var/lib/rspamd**<br>
 :floppy_disk: Redis Database in **/var/lib/redis**<br>

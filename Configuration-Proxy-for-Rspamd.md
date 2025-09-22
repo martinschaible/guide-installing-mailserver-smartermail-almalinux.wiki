@@ -49,7 +49,7 @@ systemctl start nginx
 ```
 
 ## Next
-:loudspeaker: Now the necessary requirements for **installing SmarterMail** are met:<br>
+:loudspeaker: Now the necessary requirements for **installing SmarterMail** are met:<br><br>
 :link: [Installation SmarterMail](Installation-SmarterMail)<br>
 
 ## Links:

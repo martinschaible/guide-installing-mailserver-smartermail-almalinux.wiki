@@ -12,13 +12,14 @@ Table of contents:
 :link: [Installation SmarterMail](Installation-SmarterMail)<br>
 :link: [RBLs and URIBLs](RBLs-and-URIBLs)<br>
 :link: [Migration from Windows](migration-from-windows)<br>
-:link: [Updating or Removing SmarterMail](updating-or-removing-smartermail)<br>
 
 :link: [Installation Rspamd](Installation-Rspamd)<br>
 :link: [Enabling Rspamd in SmarterMail](Enabling-Rspamd-in-SmarterMail)<br>
 
 :link: [What to Backup](What-to-Backup)<br>
 :link: [What to Monitor](What-to-Monitor)<br>
+
+:link: [Updating or Removing SmarterMail](updating-or-removing-smartermail)<br>
 
 :point_right: It makes sense to install the mail server exactly in the order of the articles.
 

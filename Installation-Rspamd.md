@@ -178,7 +178,7 @@ Let's start Rspamd and see what happens.<br>
 Now we check whether Rspamd responds to requests:
 
 ```
-curl 127.0.0.1:13344/checkv2
+curl 127.0.0.1:11334/checkv2
 ```
 
 Rspamd dumps some results:

@@ -57,6 +57,14 @@ server {
 
 We save this configuration in a file in the folder `/etc/nginx/sites-enabled`. I like to use the website address, for example, `webmail.mydomain.ch`.
 
+However, nginx cannot read files from this folder. We enable the file with a symbolic link:
+
+```
+mkdir /etc/nginx/sites-available
+mkdir /etc/nginx/sites-enabled
+ln -s /etc/nginx/sites-available/webmail.mydomain.ch.conf /etc/nginx/sites-enabled/
+```
+
 ## Avoid certificate chain errors with nginx
 
 To avoid a **certificate chain** error, the certificate must be merged with the **bundle file**:

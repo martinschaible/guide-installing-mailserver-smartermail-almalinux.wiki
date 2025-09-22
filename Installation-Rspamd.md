@@ -146,7 +146,7 @@ Rspamd talks with the mailserver over the same URL like the WebGUI. We have add 
 secure_ip = "127.0.0.1, xxx.xxx.xxx.xxx";
 ```
 
-:point_right: If RSpamd is installed **on the same server** as SmarterMail, this step is not necessary. The Communication occurs directly and without the proxy.
+:point_right: If Rspamd is installed **on the same server** as SmarterMail, this step is not necessary. The Communication occurs directly and without the proxy.
 
 ## First Start!
 Let's start Rspamd and see what happens.<br>

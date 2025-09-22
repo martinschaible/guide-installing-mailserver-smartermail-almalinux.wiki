@@ -4,17 +4,17 @@ Table of contents:
 
 :link: [Preparing the server](Preparing-the-server)<br>
 :link: [Installation nftables](Installation-nftables)<br>
+
 :link: [Installation nginx](Installation-nginx)<br>
 :link: [Configuration Proxy for SmarterMail](Configuration-Proxy-for-SmarterMail)<br>
+:link: [Configuration Proxy for Rspamd](Configuration-Proxy-for-Rspamd)<br>
 
 :link: [Installation SmarterMail](Installation-SmarterMail)<br>
 :link: [RBLs and URIBLs](RBLs-and-URIBLs)<br>
 :link: [Migration from Windows](migration-from-windows)<br>
 :link: [Updating or Removing SmarterMail](updating-or-removing-smartermail)<br>
 
-:link: [Configuration Proxy for Rspamd](Configuration-Proxy-for-Rspamd)<br>
 :link: [Installation Rspamd](Installation-Rspamd)<br>
-
 :link: [Enabling Rspamd in SmarterMail](Enabling-Rspamd-in-SmarterMail)<br>
 
 :link: [What to Backup](What-to-Backup)<br>

@@ -15,4 +15,4 @@ Additionally i added this to the monitoring:
 * Active HTTPS check: Availability of the WebGUi by checking a keyword.
 * Expiration date of the certificate.
 
-[Home](/)
+[Home](/..)

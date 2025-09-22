@@ -127,6 +127,13 @@ servers = "127.0.0.1";
 backend = "redis";
 ```
 
+We need a worker configuration. It defines the address where the worker should accept connections.
+This file needs to be created: `/etc/rspamd/local.d/worker-normal.inc`. Add this setting:
+
+```
+bind_socket = "127.0.0.1:11333";
+```
+
 Now the password for accessing the **WebGui** must be set. This will be done on the shell with the commandline administration tool. Enter this:
 
 ```

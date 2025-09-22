@@ -149,12 +149,19 @@ secure_ip = "127.0.0.1, xxx.xxx.xxx.xxx";
 :point_right: If Rspamd is installed **on the same server** as SmarterMail, this step is not necessary. The Communication occurs directly and without the proxy.
 
 ## First Start!
-Let's start Rspamd and see what happens.<br>
-:arrow_right: After starting, check the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.
+Before we start Rspamd, we check the configuration for errors. Any typos would now be revealed.
+```
+rspamadm configtest
+```
+
+Finally we can start the service:
 
 ```
 systemctl start rspamd
 ```
+
+Let's start Rspamd and see what happens.<br>
+:arrow_right: Check now the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.
 
 ## Next
 :boom: The very last step: **Rspamd** must be enabled in **SmarterMail**:<br>

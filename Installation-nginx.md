@@ -99,8 +99,9 @@ With this configuration, a [Test for modern Internet Standards](https://en.inter
 :point_right: This test can only be done after the first website has been created.
 
 ## Next
-:boom: nginx is ready and we create a proxy for the **SmarterMail WebMail**:<br>
+:boom: nginx is ready and we create a proxy for the **SmarterMail WebMail** and **Rspamd**:<br>
 :link: [Configuration Proxy for SmarterMail](Configuration-Proxy-for-SmarterMail)<br>
+:link: [Configuration Proxy for Rspamd](Configuration-Proxy-for-Rspamd)<br>
 
 ## Links
 :link: [Pre-defined DHE groups](https://github.com/internetstandards/dhe_groups)<br>

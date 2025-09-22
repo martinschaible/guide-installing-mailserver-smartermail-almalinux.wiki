@@ -21,3 +21,7 @@ Here's a list of the important file and folders:
 ## System
 :file_folder: Configuration files in **/etc/nginx/conf.d**<br>
 :file_folder: Configuration files in **/etc/nginx/sites-available**<br>
+
+## Next
+:loudspeaker: But this is really the last task:<br><br>
+:link: [What to Monitor](What-to-Monitor)<br>

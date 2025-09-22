@@ -99,8 +99,9 @@ server {
 ```
 
 ## Next
-:boom: Now the necessary requirements for **installing SmarterMail** are met:<br>
-:link: [Installation SmarterMail](Installation-SmarterMail)<br>
+:boom:
+We create a second proxy **Rspamd**:
+:link: [Configuration Proxy for Rspamd](Configuration-Proxy-for-Rspamd)<br>
 
 ## Links
 :link: [SmarterTools: Configure an Alternative Linux Web Server](https://portal.smartertools.com/kb/a3652/configure-an-alternative-linux-web-server-for-smartermail.aspx?KBSearchID=946437)<br>

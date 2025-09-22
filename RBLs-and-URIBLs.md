@@ -61,7 +61,7 @@ SEM URIBL fresh
 
 
 ## Next
-:boom: The installation and configuration phase is over. Now comes the final act: the data transfer and the final switchover: <br>
+:loudspeaker: The installation and configuration phase is over. Now comes the final act: the data transfer and the final switchover:<br><br>
 :link: [Migration from Windows](migration-from-windows)<br>
 
 ### Links

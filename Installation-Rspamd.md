@@ -142,4 +142,4 @@ systemctl start rspamd
 
 ## Links
 :link: [Valkey](https://valkey.io)<br>
-:link: [Rspamd Documentation](https://rspamd.com/doc)
+:link: [Rspamd Documentation](https://docs.rspamd.com)

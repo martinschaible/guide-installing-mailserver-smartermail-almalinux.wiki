@@ -100,7 +100,7 @@ server {
 
 ## Next
 :boom:
-We create a second proxy **Rspamd**:
+We create a second proxy **Rspamd**:<br>
 :link: [Configuration Proxy for Rspamd](Configuration-Proxy-for-Rspamd)<br>
 
 ## Links

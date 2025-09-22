@@ -127,7 +127,8 @@ Now it's time to install the following:
 I'll leave these things up to you.
 
 ## Next
-:loudspeaker: We need a firewall. Let's got to the installation of **nftables**: :link: [Installation nftables](Installation-nftables)<br>
+:loudspeaker: We need a firewall. Let's got to the installation of **nftables**:<br><br>
+:link: [Installation nftables](Installation-nftables)<br>
 
 ## Links
 :link: [Midnight Commander](http://midnight-commander.org)<br>

@@ -9,7 +9,7 @@ server {
     add_header X-Frame-Options SAMEORIGIN;
     add_header X-XSS-Protection "1; mode=block";
 
-    server_name rspamd.netfusion.ch;
+    server_name rspamd.mydomain.ch;
     
     location / {
         root /usr/share/rspamd/www/;
@@ -30,7 +30,7 @@ server {
 }
 
 server {
-    if ($host = rspamd.netfusion.ch) {
+    if ($host = rspamd.mydomain.ch) {
         return 301 https://$host$request_uri;
     } # managed by Certbot
 

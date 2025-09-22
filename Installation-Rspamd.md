@@ -154,6 +154,8 @@ Before we start Rspamd, we check the configuration for errors. Any typos would n
 rspamadm configtest
 ```
 
+The result is a simple **syntax okay**. So far, so good.
+
 Finally we can start the service:
 
 ```
@@ -162,6 +164,19 @@ systemctl start rspamd
 
 Let's start Rspamd and see what happens.<br>
 :arrow_right: Check now the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.
+
+## Communication Checks
+Now we check whether Rspamd responds to requests:
+
+```
+curl 127.0.0.1:13344/checkv2
+```
+
+Rspamd dumps some results:
+
+```
+{"is_skipped":false,"score":0.0,"required_score":100.0,"action":"no action","thresholds":{"reject":100.0,"add header":6.0,"greylist":4.0},"symbols":{},"messages":{},"time_real":0.003437,"milter":{"remove_headers":{"X-Spam":0}}}
+```
 
 ## Next
 :boom: The very last step: **Rspamd** must be enabled in **SmarterMail**:<br>

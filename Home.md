@@ -23,4 +23,5 @@ Table of contents:
 
 :point_right: It makes sense to install the mail server exactly in the order of the articles.
 
+<hr>
 :boom: Note: When I talk about **certificates**, I mean a purchased certificate. I cover everything with a **wildcard certificate**. It costs some money, but it makes my life easier. Of course, you could also use **Let's Encrypt**.

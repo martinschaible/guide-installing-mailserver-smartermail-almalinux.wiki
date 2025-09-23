@@ -173,7 +173,7 @@ systemctl start rspamd
 :arrow_right: Rspamd will be busy for a few minutes. The log file will grow quite a bit.
 
 
-## Communication Checks
+## Communication Check
 Now we check whether Rspamd responds to requests:
 
 ```

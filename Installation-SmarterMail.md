@@ -70,6 +70,14 @@ Installation complete!
 
 SmarterMail listens on port **17017**. The proxy then uses this port with nginx.
 
+Let’s quickly check whether WebMail is working.
+
+```
+curl 127.0.0.1:17017
+```
+
+Tons of HTML stuff now scrolls through. That's a good thing!
+
 :boom: The SmarterMail service should now be stopped immediately. WebMail is not yet accessible, and an unconfigured mail server should not be active.
 
 ```

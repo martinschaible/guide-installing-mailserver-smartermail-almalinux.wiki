@@ -65,6 +65,11 @@ mkdir /etc/nginx/sites-enabled
 ln -s /etc/nginx/sites-available/webmail.mydomain.ch.conf /etc/nginx/sites-enabled/
 ```
 
+We also need to create the directory for the log file:
+```
+mkdir /var/log/nginx/webmail.mydomain.ch
+```
+
 ## Avoid certificate chain errors with nginx
 
 To avoid a **certificate chain** error, the certificate must be merged with the **bundle file**:

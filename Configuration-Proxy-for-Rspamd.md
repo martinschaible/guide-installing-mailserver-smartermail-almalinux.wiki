@@ -42,8 +42,12 @@ server {
 }
 ```
 
-Start nginx now:
+We also need to create the directory for the log file:
+```
+mkdir /var/log/nginx/rspamd.mydomain.ch
+```
 
+Start nginx now:
 ```
 systemctl start nginx
 ```

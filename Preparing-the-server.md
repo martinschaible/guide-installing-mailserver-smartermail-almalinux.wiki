@@ -81,10 +81,11 @@ The website should now be accessible at `https://<hostname>:9090`.
 I install these useful tools on each server:
 * **Fastfetch** displays basic system information in a nice format.
 * **Htop** displays a dynamic overview of running processes and used system resources.
+* **netstat** is a powerful network utility tool used to display network stuff.
 *  **Tar** isn't actually preinstalled on AlmaLinux.
 
 ```
-dnf install fastfetch htop tar
+dnf install fastfetch htop netstat tar
 ```
 
 ### EPEL Repository

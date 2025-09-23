@@ -163,14 +163,31 @@ rspamadm configtest
 
 The result is a simple **syntax okay**. So far, so good.
 
-Finally we can start the service:
+Finally we can start the service and we check the status:
 
 ```
 systemctl start rspamd
+systemctl status rspamd
 ```
 
 :arrow_right: Check now the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.<br>
 :arrow_right: Rspamd will be busy for a few minutes. The log file will grow quite a bit.
+
+## Check listening ports
+
+```
+netstat -tlnp | grep rspamd
+```
+
+The result should look like this:
+
+```
+tcp        0      0 127.0.0.1:11332         0.0.0.0:*               LISTEN      2476427/rspamd: mai 
+tcp        0      0 127.0.0.1:11333         0.0.0.0:*               LISTEN      2476427/rspamd: mai 
+tcp        0      0 127.0.0.1:11334         0.0.0.0:*               LISTEN      2476427/rspamd: mai 
+tcp6       0      0 ::1:11334               :::*                    LISTEN      2476427/rspamd: mai 
+tcp6       0      0 ::1:11332               :::*                    LISTEN      2476427/rspamd: mai 
+```
 
 
 ## Communication Check

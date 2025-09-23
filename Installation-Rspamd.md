@@ -169,7 +169,6 @@ Finally we can start the service:
 systemctl start rspamd
 ```
 
-Let's start Rspamd and see what happens.<br>
 :arrow_right: Check now the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.<br>
 :arrow_right: Rspamd will be busy for a few minutes. The log file will grow quite a bit.
 

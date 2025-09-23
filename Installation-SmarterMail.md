@@ -68,6 +68,7 @@ SmarterMail is now running.
 Installation complete!
 ```
 
+## Communication Check
 SmarterMail listens on port **17017**. The proxy then uses this port with nginx.
 
 Let’s quickly check whether WebMail is working.
@@ -84,6 +85,7 @@ Tons of HTML stuff now scrolls through. That's a good thing!
 systemctl stop smartermail
 ```
 
+## Final Steps
 If you have a suitable configuration from the production server, you could copy these two files:
 
 :floppy_disk: /etc/smartermail/administrators.json<br>

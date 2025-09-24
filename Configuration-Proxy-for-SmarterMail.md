@@ -147,6 +147,9 @@ server {
 }
 ```
 
+## Configuration tests
+
+
 ## Next
 :loudspeaker: We create a second proxy **Rspamd**:<br><br>
 :link: [Configuration Proxy for Rspamd](Configuration-Proxy-for-Rspamd)<br>

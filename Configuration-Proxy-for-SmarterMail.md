@@ -86,7 +86,8 @@ server {
 }
 ```
 
-We save this configuration in a file in the folder `/etc/nginx/sites-enabled`. I like to use the website address, for example, `webmail.mydomain.ch`.
+We save this configuration in a file in the folder `/etc/nginx/sites-enabled`.
+:point_right: I usually use the domain name as the file name, for example, `webmail.mydomain.ch.conf`.
 
 However, nginx cannot read files from this folder. We enable the file with a **symbolic link**:
 

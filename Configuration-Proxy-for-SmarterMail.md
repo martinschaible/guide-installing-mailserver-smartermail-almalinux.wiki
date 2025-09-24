@@ -8,50 +8,80 @@ The proxy configuration from SmarterTools works nicely and is complete. I tweake
 :boom: We never ever add stuff directly in the file `/etc/nginx/nginx.conf`. There is a much cooler way to add stuff to the nginx configuration.<br>
 
 ```
+server {
+    listen 111.111.111.111:80; 
+    listen	[::]:80;
+    server_name	webmail.mydomain.ch;
+
+    return 301 https://$host$request_uri;
+}
+
 server { 
-	listen 80; 
-	listen 443 ssl; 
+    listen 111.111.111.111:80; 
+    listen 111.111.111.111:443 ssl; 
 
     http2 on;
-	server_name webmail.mydomain.ch, autodiscover.mydomain.ch;
+    server_name webmail.mydomain.ch, autodiscover.mydomain.ch;
 
-	access_log /var/log/nginx/domains/webmail.mydomain.ch/access.log; 
-	error_log /var/log/nginx/domains/webmail.mydomain.ch/error.log; 
+    access_log /var/log/nginx/domains/webmail.mydomain.ch/access.log; 
+    error_log /var/log/nginx/domains/webmail.mydomain.ch/error.log; 
 
-    ssl_certificate     /etc/ssl/certs/mydomain.ch/mydomain.ch.bundle.crt;
-    ssl_certificate_key /etc/ssl/certs/mydomain.ch/mydomain.ch.key;
+    ssl_certificate     /etc/ssl/certs/mydomain.ch/star.mydomain.ch.bundle.crt;
+    ssl_certificate_key /etc/ssl/certs/mydomain.ch/star.mydomain.ch.key;
 
-	# Proxy settings 
-	location / { 
-		proxy_pass http://localhost:17017;
-		
-		proxy_set_header Connection ""; 
-		proxy_set_header Host $host; 
-		proxy_set_header X-Real-IP $remote_addr; 
-		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for; 
-		proxy_set_header X-Forwarded-Proto $scheme; 
-		proxy_set_header X-Forwarded-Host $host;
-		# X-Forwarded-Prefix is not typically used in NGINX and might need custom handling 
+    # Enable and verify OCSP stapling
+    ssl_stapling on;
+    ssl_stapling_verify on;
+    ssl_trusted_certificate /etc/ssl/certs/star.mydomain.ch/star.mydomain.ch.bundle.crt;
+    
+    # Configure DNS resolver for OCSP 
+    resolver 185.12.66.2 185.12.66.1 valid=60s;
+    resolver_timeout 10s;
 
-		# Proxy settings for WebSockets
-		proxy_http_version 1.1;
-		proxy_set_header Upgrade $http_upgrade;
-		proxy_set_header Connection "Upgrade";
+    add_header Strict-Transport-Security "max-age=63072000; includeSubDomains" always;
+    add_header X-Frame-Options DENY;
+    add_header X-Content-Type-Options nosniff;
+    add_header X-XSS-Protection "1; mode=block";
 
-		# Buffer settings 
-		proxy_buffer_size 4096k; 
-		proxy_buffers 8 4096k; 
-		proxy_busy_buffers_size 4096k; 
+    # Don't allow any robots
+    # --------------------------------------------------------------------------
+    location = /robots.txt {
+        add_header  Content-Type  text/plain;
+        return      200 "User-agent: *\nDisallow: /\n";
+    }
 
-		# Timeouts 
-		proxy_connect_timeout 1200s; 
-		proxy_send_timeout 1200s; 
-		proxy_read_timeout 1200s; 
+    # SmarterMail related settings
+    # --------------------------------------------------------------------------
+    location / { 
+        proxy_pass http://127.0.0.1:17017;
+	
+        proxy_set_header Connection ""; 
+        proxy_set_header Host $host; 
+        proxy_set_header X-Real-IP $remote_addr; 
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for; 
+        proxy_set_header X-Forwarded-Proto $scheme; 
+        proxy_set_header X-Forwarded-Host $host;
+        # X-Forwarded-Prefix is not typically used in NGINX and might need custom handling 
 
-		# SSL Offloading 
-		proxy_ssl_server_name on; 
-		proxy_ssl_protocols TLSv1.2 TLSv1.3; 
-	}
+        # Proxy settings for WebSockets
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "Upgrade";
+
+        # Buffer settings 
+        proxy_buffer_size 4096k; 
+        proxy_buffers 8 4096k; 
+        proxy_busy_buffers_size 4096k; 
+
+        # Timeouts 
+        proxy_connect_timeout 1200s; 
+        proxy_send_timeout 1200s; 
+        proxy_read_timeout 1200s; 
+
+        # SSL Offloading 
+        proxy_ssl_server_name on; 
+        proxy_ssl_protocols TLSv1.2 TLSv1.3; 
+    }
 }
 ```
 
@@ -78,7 +108,7 @@ I'm creating the folder `domains` folder because that's how our **DirectAdmin co
 To avoid a **certificate chain** error, the certificate must be merged with the **bundle file**:
 
 ```
-cat mydomain.ch.crt mydomain.ch.ca-bundle >> mydomain.ch.bundle.crt
+cat star.mydomain.ch.crt star.mydomain.ch.ca-bundle >> star.mydomain.ch.bundle.crt
 ```
 
 This can, of course, also be done with an editor, which avoids the following problem: The **cat** command doesn't insert a line break between the two files.

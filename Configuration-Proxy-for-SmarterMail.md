@@ -15,8 +15,8 @@ server {
     http2 on;
 	server_name webmail.mydomain.ch, autodiscover.mydomain.ch;
 
-	access_log /var/log/nginx/webmail.mydomain.ch/access.log; 
-	error_log /var/log/nginx/webmail.mydomain.ch/error.log; 
+	access_log /var/log/nginx/domains/webmail.mydomain.ch/access.log; 
+	error_log /var/log/nginx/domains/webmail.mydomain.ch/error.log; 
 
     ssl_certificate     /etc/ssl/certs/mydomain.ch/mydomain.ch.bundle.crt;
     ssl_certificate_key /etc/ssl/certs/mydomain.ch/mydomain.ch.key;
@@ -65,9 +65,10 @@ mkdir /etc/nginx/sites-enabled
 ln -s /etc/nginx/sites-available/webmail.mydomain.ch.conf /etc/nginx/sites-enabled/
 ```
 
-We also need to create the directory for the log file:
+We also need to create the directory for the log files:
 ```
 mkdir /var/log/nginx/webmail.mydomain.ch
+mkdir /var/log/nginx/domains/webmail.mydomain.ch
 ```
 
 ## Avoid certificate chain errors with nginx

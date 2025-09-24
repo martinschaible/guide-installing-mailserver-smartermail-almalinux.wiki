@@ -23,8 +23,8 @@ server {
     http2 on;
     server_name webmail.mydomain.ch, autodiscover.mydomain.ch;
 
-    access_log /var/log/nginx/domains/webmail.mydomain.ch/access.log; 
-    error_log /var/log/nginx/domains/webmail.mydomain.ch/error.log; 
+    access_log          /var/log/nginx/domains/webmail.mydomain.ch/access.log; 
+    error_log           /var/log/nginx/domains/webmail.mydomain.ch/error.log; 
 
     ssl_certificate     /etc/ssl/certs/mydomain.ch/star.mydomain.ch.bundle.crt;
     ssl_certificate_key /etc/ssl/certs/mydomain.ch/star.mydomain.ch.key;

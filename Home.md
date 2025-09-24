@@ -2,6 +2,7 @@
 
 Table of contents:
 
+:link: [Preparations](Preparations)<br>
 :link: [Preparing the server](Preparing-the-server)<br>
 :link: [Installation nftables](Installation-nftables)<br>
 

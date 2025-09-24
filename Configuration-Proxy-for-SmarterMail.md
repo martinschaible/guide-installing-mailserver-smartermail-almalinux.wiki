@@ -1,10 +1,10 @@
 ## Proxy with nginx
-The proxy configuration from SmarterTools works nicely and is complete. I tweaked a few details:
-* The web server listens on a specific IP address
-* The path to the certificates
-* The path to the web server logs
-* Exclude Bots and crawlers.
-* I've adjusted the order as we do in other projects. However, this is purely cosmetic.
+The proxy configuration from SmarterTools works nicely and is complete. I tweaked a few details:<br>
+:small_orange_diamond: The web server listens on a specific IP address.<br>
+:small_orange_diamond: The path to the certificates.<br>
+:small_orange_diamond: The path to the web server logs.<br>
+:small_orange_diamond: Exclude Bots and crawlers.<br>
+:small_orange_diamond: I've adjusted the order as we do in other projects. However, this is purely cosmetic.<br>
 
 :boom: We never ever add stuff directly in the file `/etc/nginx/nginx.conf`. There is a much cooler way to add stuff to the nginx configuration.<br>
 

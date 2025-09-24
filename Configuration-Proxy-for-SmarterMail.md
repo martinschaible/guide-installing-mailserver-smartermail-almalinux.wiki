@@ -1,6 +1,6 @@
 ## Proxy with nginx
 The proxy configuration from SmarterTools works nicely and is complete. I tweaked a few details:<br>
-:small_orange_diamond: The web server listens on a specific IP address. Get the details on this page: [Preparations](Preparations)<br>
+:small_orange_diamond: The web server listens on a specific IP address. Get the details on this page: [Preparations](Preparations#ip-address)<br>
 :small_orange_diamond: The path to the certificates.<br>
 :small_orange_diamond: The path to the web server logs.<br>
 :small_orange_diamond: Exclude Bots and crawlers.<br>

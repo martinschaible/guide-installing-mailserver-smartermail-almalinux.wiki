@@ -1,7 +1,8 @@
 ## Proxy with nginx
-The proxy configuration from SmarterTools works nicely and is complete. I tweaked a few minor details:
+The proxy configuration from SmarterTools works nicely and is complete. I tweaked a few details:
+* The web server listens on a specific IP address
 * The path to the certificates
-* The path to the web server logs.
+* The path to the web server logs
 * Exclude Bots and crawlers.
 * I've adjusted the order as we do in other projects. However, this is purely cosmetic.
 
@@ -87,7 +88,7 @@ server {
 
 We save this configuration in a file in the folder `/etc/nginx/sites-enabled`. I like to use the website address, for example, `webmail.mydomain.ch`.
 
-However, nginx cannot read files from this folder. We enable the file with a symbolic link:
+However, nginx cannot read files from this folder. We enable the file with a **symbolic link**:
 
 ```
 mkdir /etc/nginx/sites-available

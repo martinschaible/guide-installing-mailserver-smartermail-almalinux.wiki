@@ -65,11 +65,13 @@ mkdir /etc/nginx/sites-enabled
 ln -s /etc/nginx/sites-available/webmail.mydomain.ch.conf /etc/nginx/sites-enabled/
 ```
 
-We also need to create the directory for the log files:
+We also need to create the directory for the **log files**:
 ```
 mkdir /var/log/nginx/webmail.mydomain.ch
 mkdir /var/log/nginx/domains/webmail.mydomain.ch
 ```
+
+I'm creating the folder `domains` folder because that's how our **DirectAdmin control panel** does it, and I like to use the same structure.
 
 ## Avoid certificate chain errors with nginx
 

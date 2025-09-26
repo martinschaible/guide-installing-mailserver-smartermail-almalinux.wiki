@@ -151,7 +151,7 @@ server {
 
 
 ## Next
-:loudspeaker: We create a second proxy **Rspamd**:<br><br>
+:loudspeaker: **Rspamd** also requires a proxy:<br><br>
 :link: [Configuration Proxy for Rspamd](Configuration-Proxy-for-Rspamd)<br>
 
 ## Links

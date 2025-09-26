@@ -95,10 +95,10 @@ systemctl restart nginx
 systemctl status nginx
 ```
 
+## Default Website
+
 With this configuration, a [Test for modern Internet Standards](https://en.internet.nl) should pass nicely, with 80 percent achievable.<br>
 :point_right: This test can only be done after the first website has been created.
-
-## Default Website
 
 ## Next
 :loudspeaker: nginx is ready and we create a proxy for the **SmarterMail WebMail** and **Rspamd**:<br><br>

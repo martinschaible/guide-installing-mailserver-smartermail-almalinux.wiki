@@ -36,7 +36,7 @@ OS: AlmaLinux 10.0 (Purple Lion)
 Installer version: 100.0.9399.30566
 ------------------------------
 
-Detected SmarterMail version 100.0.9399.30566 installed on this machine.
+Detected SmarterMail version 100.0.9392.29956 installed on this machine.
 Stopping SmarterMail service
 SmarterMail service stopped
 Successfully removed SmarterMail files                                    

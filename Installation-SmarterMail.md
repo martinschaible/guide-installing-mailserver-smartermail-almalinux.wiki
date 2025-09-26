@@ -94,7 +94,23 @@ If you have a suitable configuration from the production server, you could copy 
 This has the advantage that the next time you start the SmarterMail service, a **suitable configuration** and an **administrator** account will be available.
 
 
-### Disabling ClamAV
+### Disabling or removing ClamAV
+You can disable **ClamAV** in WebMail later.
+
+Guess how much RAM ClamAV requires? It uses up **1.3 GB** of RAM. In comparison, SmarterMail and Rspamd use just 200 MB.
+
+If, like me, you find ClamAV pretty crappy, you can simply uninstall it:
+
+```
+dnf remove clamav clamav-freshclam
+```
+
+Two folders remain, which must be removed manually:
+```
+rmdir dir1 /etc/clamd.d
+rmdir dir1 /etc/clamd.scan
+```
+
 
 ## Next
 :loudspeaker: The installation and configuration phase is over. Now comes the final act: the data transfer from the old server:<br><br>

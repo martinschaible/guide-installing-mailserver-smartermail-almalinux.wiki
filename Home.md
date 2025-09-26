@@ -16,7 +16,7 @@ Table of contents:
 :link: [Installation Rspamd](Installation-Rspamd)<br>
 :link: [Enabling Rspamd in SmarterMail](Enabling-Rspamd-in-SmarterMail)<br>
 
-:link: [Spam Settings SmarterMail versus Rspamd](Spam-Settings-SmarterMail-Rspamd)<br>
+:link: [Spam Settings SmarterMail versus Rspamd](Spam-Settings-SmarterMail-versus-Rspamd)<br>
 :link: [RBLs and URIBLs](RBLs-and-URIBLs)<br>
 
 :link: [What to Backup](What-to-Backup)<br>

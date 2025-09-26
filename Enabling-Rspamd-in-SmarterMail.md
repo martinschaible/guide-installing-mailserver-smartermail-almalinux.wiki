@@ -31,3 +31,5 @@ Then head over the UI of Rspamd.
 You should be very happy now 😄 At least, i was.
 
 ## Next
+:loudspeaker: **SmarterMail** and **Rspamd** may overlap in their spam checking methods. We now need to decide which software is responsible for which tests:<br><br>
+:link: [Settings SmarterMail versus Rspamd](Settings-SmarterMail-versus-Rspamd)<br>

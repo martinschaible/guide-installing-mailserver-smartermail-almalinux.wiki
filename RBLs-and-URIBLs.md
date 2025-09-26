@@ -61,8 +61,9 @@ SEM URIBL fresh
 
 
 ## Next
-:loudspeaker: The installation and configuration phase is over. Now comes the final act: the data transfer and the final switchover:<br><br>
-:link: [Migration from Windows](migration-from-windows)<br>
+:loudspeaker: We still have two important little things to do:<br><br>
+:link: [What to Backup](What-to-Backup)<br>
+:link: [What to Monitor](What-to-Monitor)<br>
 
 ### Links
 :link: [Blacklist Performance Monitor](https://www.intra2net.com/de/support/antispam/index.php_sort=accuracy_order=desc.html)<br>

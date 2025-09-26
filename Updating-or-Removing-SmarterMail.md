@@ -86,13 +86,13 @@ And these files:
 :file_folder: /etc/smartermail/settings.json<br>
 :file_folder: /etc/smartermail/SMVersions.xml<br>
 
-It's really reassuring that the uninstaller deletes absolutely no data or configurations :-)
+It's really reassuring that the uninstaller deletes absolutely no data or configurations :relaxed:<br>
 
 ## Removing ClamAV
-The SmarterMail installer installs ClamAV but doesn't remove it. Then we uninstall it ourselves:
+The SmarterMail installer installs **ClamAV** but doesn't remove it. Then we uninstall it ourselves:
 
 ```
-dnf remove clamav clamav-update
+dnf remove clamav clamav-freshclam
 ```
 
 Two folders remain, which must be removed manually:

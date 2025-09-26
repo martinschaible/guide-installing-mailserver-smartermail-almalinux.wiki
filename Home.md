@@ -22,9 +22,13 @@ Table of contents:
 :link: [What to Backup](What-to-Backup)<br>
 :link: [What to Monitor](What-to-Monitor)<br>
 
-:link: [Updating or Removing SmarterMail](updating-or-removing-smartermail)<br>
+:point_right: It makes sense to install the mail server exactly in the order of the articles.<br>
 
-:point_right: It makes sense to install the mail server exactly in the order of the articles.
+For people who forget everything, I have provided a list of command line tools here:<br>
+
+:link: [Cheat Sheet](Cheet-Sheet)<br><br>
+
+:link: [Updating or Removing SmarterMail](updating-or-removing-smartermail)<br><br>
 
 :boom: Note: When I talk about **certificates**, I mean a purchased certificate. I cover everything with a **wildcard certificate**. It costs some money, but it makes my life easier. Of course, you could also use **Let's Encrypt**.
 

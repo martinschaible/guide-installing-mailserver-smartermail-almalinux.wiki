@@ -60,31 +60,33 @@ Fortunately, the installer of SmarterMail doesn't delete everything.
 :thumbsup: Data and configuration files remain untouched.
 
 These folders are affected:
-* /var/lib/smartermail/Certificates
-* /var/lib/smartermail/Domains
-* /var/lib/smartermail/Logs
-* /var/lib/smartermail/Quarantine
-* /var/lib/smartermail/Spool
-* /etc/smartermail/App_Data
-* /etc/smartermail/Archived Data
-* /etc/smartermail/Logs
-* /etc/smartermail/SmartHostCaches
-* /etc/smartermail/Stats
+:file_folder: /var/lib/smartermail/Certificates<br>
+:file_folder: /var/lib/smartermail/Domains<br>
+:file_folder: /var/lib/smartermail/Logs<br>
+:file_folder: /var/lib/smartermail/Quarantine<br>
+:file_folder: /var/lib/smartermail/Spool<br>
+:file_folder: /etc/smartermail/App_Data<br>
+:file_folder: /etc/smartermail/Archived Data<br>
+:file_folder: /etc/smartermail/Logs<br>
+:file_folder: /etc/smartermail/SmartHostCaches<br>
+:file_folder: /etc/smartermail/Stats<br>
 
 And these files:
 
-* /etc/smartermail/administrators.xml
-* /etc/smartermail/auth-tokens.sbin
-* /etc/smartermail/avatarchache.txt
-* /etc/smartermail/common-passwords.json
-* /etc/smartermail/domains.json
-* /etc/smartermail/events.json
-* /etc/smartermail/greylist-filters.json
-* /etc/smartermail/ids-blocks.json
-* /etc/smartermail/ip-access.sbin
-* /etc/smartermail/notifications.json
-* /etc/smartermail/settings.json
-* /etc/smartermail/SMVersions.xml
+:file_folder: /etc/smartermail/administrators.xml<br>
+:file_folder: /etc/smartermail/auth-tokens.sbin<br>
+:file_folder: /etc/smartermail/avatarchache.txt<br>
+:file_folder: /etc/smartermail/common-passwords.json<br>
+:file_folder: /etc/smartermail/domains.json<br>
+:file_folder: /etc/smartermail/events.json<br>
+:file_folder: /etc/smartermail/greylist-filters.json<br>
+:file_folder: /etc/smartermail/ids-blocks.json<br>
+:file_folder: /etc/smartermail/ip-access.sbin<br>
+:file_folder: /etc/smartermail/notifications.json<br>
+:file_folder: /etc/smartermail/settings.json<br>
+:file_folder: /etc/smartermail/SMVersions.xml<br>
+
+It's really reassuring that the uninstaller deletes absolutely no data or configurations :-)
 
 ## Removing ClamAV
 The SmarterMail installer installs ClamAV but doesn't remove it. Then we uninstall it ourselves:

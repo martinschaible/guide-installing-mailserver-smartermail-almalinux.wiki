@@ -97,7 +97,7 @@ This has the advantage that the next time you start the SmarterMail service, a *
 ### Disabling ClamAV
 
 ## Next
-:loudspeaker: The installation and configuration phase is over. Now comes the final act: the data transfer and the final switchover:<br><br>
+:loudspeaker: The installation and configuration phase is over. Now comes the final act: the data transfer from the old server:<br><br>
 :link: [Migration from Windows](migration-from-windows)<br>
 
 ## Links

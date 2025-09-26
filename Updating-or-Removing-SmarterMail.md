@@ -5,9 +5,9 @@ It's done in just a few minutes:
 
 ```
 cd /tmp
-curl -O https://downloads.smartertools.com/smartermail/100.0.9378/smartermail_9378
-chmod +x smartermail_9378
-./smartermail_9378 install
+curl -O https://downloads.smartertools.com/smartermail/100.0.9378/smartermail_9399
+chmod +x smartermail_9399
+./smartermail_9399 install
 ```
 
 Replace the build number **9378** with the current version, which you can find here:
@@ -23,9 +23,9 @@ But don't worry. We'll simply [Download](https://www.smartertools.com/smartermai
 
 ```
 cd /tmp
-curl -O https://downloads.smartertools.com/smartermail/100.0.9378/smartermail_9378
-chmod +x smartermail_9378
-./smartermail_9378 uninstall
+curl -O https://downloads.smartertools.com/smartermail/100.0.9399/smartermail_9399
+chmod +x smartermail_9399
+./smartermail_9399 uninstall
 ```
 
 This is what the uninstallation message looks like:

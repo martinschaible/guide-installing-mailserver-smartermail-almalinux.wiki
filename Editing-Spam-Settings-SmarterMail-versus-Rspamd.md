@@ -101,5 +101,9 @@ In WebMail we find the settings under _Settings_, then _Antispam_ and then _Spam
 For all services, at least **Enable Spool Filtering** must be active.<br>
 :point_right: These are the default settings that are set during installation.
 
+## Next
+:loudspeaker: We'll be there soon, but the blacklists definitely need to be adjusted and expanded: <br><br>
+:link: [RBLs and URIBLs](RBLs-and-URIBLs)<br>
+
 ### Links
 :link: [SmarterTools Knowledge Base: Recommended SPAM Settings](https://portal.smartertools.com/kb/a2734/recommended-spam-settings.aspx)<br>

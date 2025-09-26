@@ -88,6 +88,13 @@ systemctl enable rspamd
 
 :point_right: Before we start Rspamd for the first time, we need to provide a suitable configuration.
 
+After starting Rspamd, i had many errors related to Redis in the log. Replacing `localhost` with `127.0.0.1` did help.
+Create the new file `/etc/rspamd/local.d/redis.conf` and these two settings:
+```
+read_servers = "127.0.0.1:6379";
+write_servers = "127.0.0.1:6379";
+```
+
 ## Configuration Rspamd
 * Originally the **timeout** is set to 1 second and the numbers of sockets is set to 16.
 * We increase the values ​​for **dns_max_requests** from 64 to 128.

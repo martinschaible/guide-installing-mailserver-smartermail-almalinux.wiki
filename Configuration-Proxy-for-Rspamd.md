@@ -53,7 +53,7 @@ systemctl start nginx
 ```
 
 ## Next
-:loudspeaker: Now the necessary requirements for **installing SmarterMail** are met:<br><br>
+:loudspeaker: The two proxies are created. We can now install the products. Let's start with **SmarterMail**:<br><br>
 :link: [Installation SmarterMail](Installation-SmarterMail)<br>
 
 ## Links:

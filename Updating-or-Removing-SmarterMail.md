@@ -10,7 +10,7 @@ chmod +x smartermail_9399
 ./smartermail_9399 install
 ```
 
-Replace the build number **9378** with the current version, which you can find here:
+Replace the build number **9399** with the current version, which you can find here:
 
 [Download SmarterMail](https://www.smartertools.com/smartermail/downloads)
 

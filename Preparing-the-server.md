@@ -66,7 +66,7 @@ Activate **root** by adding the comment character:
 #root
 ```
 
-Finally, a **valid certificate* must be copied to the folder `/etc/cockpit/ws-certs.d`.
+Finally, a **valid certificate** must be copied to the folder `/etc/cockpit/ws-certs.d`.
 
 Now we start the service and check it right away:
 

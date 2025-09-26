@@ -65,7 +65,6 @@ These folders are affected:
 * /var/lib/smartermail/Logs
 * /var/lib/smartermail/Quarantine
 * /var/lib/smartermail/Spool
-
 * /etc/smartermail/App_Data
 * /etc/smartermail/Archived Data
 * /etc/smartermail/Logs

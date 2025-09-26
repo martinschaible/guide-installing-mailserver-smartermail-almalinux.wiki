@@ -10,16 +10,16 @@ dnf install libicu
 
 ## Installation
 The installation isn't rocket science at all. Go to the [Download page at SmarterTools](https://downloads.smartertools.com/smartermail/downloads).
-There you will find the three basic installation steps. The current build number is important, e.g., 9378. 
+There you will find the three basic installation steps. The current build number is important, e.g., 9399. 
 
 Before you start the installation, change to the `/tmp` folder. Curl downloads the installation script, which is then made executable. Then the installation begins:
 
 ```
 cd /tmp
 
-curl -O https://downloads.smartertools.com/smartermail/100.0.9378/smartermail_9378
-chmod +x smartermail_9378
-sudo ./smartermail_9378 install
+curl -O https://downloads.smartertools.com/smartermail/100.0.9399/smartermail_9399
+chmod +x smartermail_9399
+sudo ./smartermail_9399 install
 ```
 
 SmarterTools did a really good job with a nice looking text-based installation script.

@@ -65,7 +65,7 @@ These folders are affected:
 * /var/lib/smartermail/Logs
 * /var/lib/smartermail/Quarantine
 * /var/lib/smartermail/Spool
-* /var/lib/Log
+
 * /etc/smartermail/App_Data
 * /etc/smartermail/Archived Data
 * /etc/smartermail/Logs
@@ -78,6 +78,7 @@ And these files:
 * /etc/smartermail/auth-tokens.sbin
 * /etc/smartermail/avatarchache.txt
 * /etc/smartermail/common-passwords.json
+* /etc/smartermail/domains.json
 * /etc/smartermail/events.json
 * /etc/smartermail/greylist-filters.json
 * /etc/smartermail/ids-blocks.json

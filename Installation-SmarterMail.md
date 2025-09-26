@@ -32,10 +32,10 @@ Here are the feedbacks from the installation:
 ```
 ------------------------------
 OS: AlmaLinux 10.0 (Purple Lion)
-Installer version: 100.0.9378.28899
+Installer version: 100.0.9399.28899
 ------------------------------
 
-Selected build: 100.0.9378.28899
+Selected build: 100.0.9399.28899
 Downloading SmarterMail and prerequisites
                                                                                                                                    
 Downloading SmarterMail ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 00:00:00   103.8 MiB                  
@@ -44,7 +44,7 @@ Downloading Cyren Premium Antispam ━━━━━━━━━━━━━━━
 Downloading Cyren Zero-hour Outbreak Detection ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 00:00:00   6.8 MiB                    
                                                                                                                                    
 Finished downloading files: Success
-Downloaded SmarterMail 100.0.9378.28899
+Downloaded SmarterMail 100.0.9399.28899
 Port 80 or 443 is in use, using port 17017 instead.
 Successfully extracted SmarterMail files                                                 
                                                                                          

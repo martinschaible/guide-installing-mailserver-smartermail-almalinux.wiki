@@ -31,6 +31,3 @@ Then head over the UI of Rspamd.
 You should be very happy now 😄 At least, i was.
 
 ## Next
-:loudspeaker: We still have two important little things to do:<br><br>
-:link: [What to Backup](What-to-Backup)<br>
-:link: [What to Monitor](What-to-Monitor)<br>

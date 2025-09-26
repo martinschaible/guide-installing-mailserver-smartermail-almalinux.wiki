@@ -222,4 +222,6 @@ We've already created and configured the proxy for Rspamd. The admin area should
 
 ## Links
 :link: [Valkey](https://valkey.io)<br>
-:link: [Rspamd Documentation](https://docs.rspamd.com)
+:link: [Deploying Rspamd For Use With SmarterMail](https://portal.smartertools.com/kb/a3595/deploying-rspamd-for-use-with-smartermail.aspx?KBSearchID=904007)<br>
+:link: [Rspamd Documentation](https://docs.rspamd.com)<br>
+:link: [Rspamd Github](https://github.com/rspamd/rspamd)<br>

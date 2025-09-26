@@ -5,7 +5,7 @@ It's done in just a few minutes:
 
 ```
 cd /tmp
-curl -O https://downloads.smartertools.com/smartermail/100.0.9378/smartermail_9399
+curl -O https://downloads.smartertools.com/smartermail/100.0.9399/smartermail_9399
 chmod +x smartermail_9399
 ./smartermail_9399 install
 ```
@@ -33,10 +33,10 @@ This is what the uninstallation message looks like:
 ```
 ------------------------------
 OS: AlmaLinux 10.0 (Purple Lion)
-Installer version: 100.0.9378.28899
+Installer version: 100.0.9399.30566
 ------------------------------
 
-Detected SmarterMail version 100.0.9314.31094 installed on this machine.
+Detected SmarterMail version 100.0.9399.30566 installed on this machine.
 Stopping SmarterMail service
 SmarterMail service stopped
 Successfully removed SmarterMail files                                    

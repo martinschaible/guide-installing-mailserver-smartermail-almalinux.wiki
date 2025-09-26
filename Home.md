@@ -1,5 +1,7 @@
 ## Guide for installing a mail server with SmarterMail on AlmaLinux
 
+:point_right: It makes sense to install the mail server exactly in the order of the articles.<br>
+
 Table of contents:
 
 :link: [Preparations](Preparations)<br>
@@ -21,8 +23,6 @@ Table of contents:
 
 :link: [What to Backup](What-to-Backup)<br>
 :link: [What to Monitor](What-to-Monitor)<br>
-
-:point_right: It makes sense to install the mail server exactly in the order of the articles.<br>
 
 :point_right: For people who forget everything, I have provided a list of command line tools here:<br>
 :link: [Cheat Sheet](Cheet-Sheet)<br><br>

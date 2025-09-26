@@ -114,7 +114,7 @@ rmdir dir1 /etc/clamd.scan
 :bomb: **Yippie-Ka-Yeah, Motherfucker**
 
 ## Next
-:loudspeaker: The installation and configuration phase is over. Now comes the final act: the data transfer from the old server:<br><br>
+:loudspeaker: The installation and configuration phase is over. Now comes the final act: the **data transfer** from the old server:<br><br>
 :link: [Migration from Windows](migration-from-windows)<br>
 
 ## Links

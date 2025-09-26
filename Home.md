@@ -39,4 +39,4 @@ Table of contents:
 :link: [SmarterTools Download SmarterMail](https://www.smartertools.com/smartermail/downloads)<br>
 :link: [SmarterTools Knowledge Base SmarterMail](https://portal.smartertools.com/kb/c2/smartermail.aspx)<br>
 :link: [SmarterTools Community](https://portal.smartertools.com/community/)<br>
-:link: (Rspamd on Discord)[https://discord.com/channels/1305504251794952273/1417796340897026129]
+:link: [Rspamd on Discord](https://discord.com/channels/1305504251794952273/1417796340897026129)<br>

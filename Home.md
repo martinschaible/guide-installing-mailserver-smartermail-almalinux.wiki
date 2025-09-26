@@ -24,12 +24,12 @@ Table of contents:
 
 :point_right: It makes sense to install the mail server exactly in the order of the articles.<br>
 
-For people who forget everything, I have provided a list of command line tools here:<br>
-
+:grey_exclamation: For people who forget everything, I have provided a list of command line tools here:<br>
 :link: [Cheat Sheet](Cheet-Sheet)<br><br>
 
+:grey_exclamation: Maybe you want to remove SmarterMail or just update it. Here's how:<br>
 :link: [Updating or Removing SmarterMail](updating-or-removing-smartermail)<br><br>
 
-:boom: Note: When I talk about **certificates**, I mean a purchased certificate. I cover everything with a **wildcard certificate**. It costs some money, but it makes my life easier. Of course, you could also use **Let's Encrypt**.
+:point_right: Note: When I talk about **certificates**, I mean a purchased certificate. I cover everything with a **wildcard certificate**. It costs some money, but it makes my life easier. Of course, you could also use **Let's Encrypt**.
 
 :bangbang: **This guide isn't complete yet. I'm still working on it. It's about 80% complete.**

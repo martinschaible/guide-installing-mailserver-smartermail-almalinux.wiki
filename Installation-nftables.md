@@ -38,21 +38,32 @@ nft list ruleset >/tmp/ruleset.txt
 Finally, we create the file `/etc/lograte.d/nftables` with the following content:
 
 ```
-var/log/nftables/*log
+# This is the nftables configuration for the logrotate utility
+
+/var/log/nftables/nftables.log
 {
+    # Run daily
     daily
-    rotate 10
-    daily
+    # Keep 1 month(s) of logs
+    rotate 1  
+    # If any of the files listed above is missing, skip them silently without
+    # emitting any errors
     missingok
+    # Ensures that log files are not rotated if they are empty
     notifempty
+    # Compress logs, as they are text and compression will save a lot of disk space
     compress
+    # Don't compress the log immediately to avoid errors about "file size changed while zipping"
+    delaycompress
+
+    # Force rsyslog to reopen the files it's using to write logs
     postrotate
-        invoke-rc.d rsyslog rotate > /dev/null
+        /usr/lib/rsyslog/rsyslog-rotate
     endscript
 }
 ```
 
-🧯 Unfortunately, this isn't working as intended yet, but CSI nftables will soon examine the crime scene.
+🧯 Unfortunately, this isn't working as intended yet. The problem will be investigated and resolved soon.
 
 ## Next
 :loudspeaker: Now we continue with this: We install and configure **nginx**:<br><br>

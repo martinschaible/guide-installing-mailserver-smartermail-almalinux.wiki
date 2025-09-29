@@ -7,9 +7,6 @@ The proxy configuration from SmarterTools works nicely and is complete. I tweake
 :small_orange_diamond: Exclude Bots and crawlers.<br>
 :small_orange_diamond: I've adjusted the order as we do in other projects. However, this is purely cosmetic.<br>
 
-:boom: We never ever add stuff directly in the file `/etc/nginx/nginx.conf`.<br>
-There is a much better way to add stuff to the nginx configuration.<br>
-
 This is the server block. You need to adjust the following entries:<br>
 :small_blue_diamond: IP address.<br>
 :small_blue_diamond: Server name.<br>
@@ -94,6 +91,8 @@ server {
     }
 }
 ```
+:boom: We never ever add stuff directly in the file `/etc/nginx/nginx.conf`.<br>
+There is a much better way to add stuff to the nginx configuration.<br>
 
 We save this configuration in a file in the folder `/etc/nginx/sites-enabled`.<br>
 :point_right: I usually use the domain name as the file name, for example, `webmail.mydomain.ch.conf`.
@@ -108,7 +107,6 @@ ln -s /etc/nginx/sites-available/webmail.mydomain.ch.conf /etc/nginx/sites-enabl
 
 We also need to create the directory for the **log files**:
 ```
-mkdir /var/log/nginx/webmail.mydomain.ch
 mkdir /var/log/nginx/domains/webmail.mydomain.ch
 ```
 

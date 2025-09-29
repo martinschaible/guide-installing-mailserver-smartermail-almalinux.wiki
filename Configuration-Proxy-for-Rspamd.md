@@ -53,13 +53,6 @@ server {
         return      200 "User-agent: *\nDisallow: /\n";
     }
 
-    # Don't allow any robots
-    # --------------------------------------------------------------------------
-    location = /robots.txt {
-        add_header  Content-Type  text/plain;
-        return      200 "User-agent: *\nDisallow: /\n";
-    }
-
     # Rspamd related settings
     # --------------------------------------------------------------------------
     location / {

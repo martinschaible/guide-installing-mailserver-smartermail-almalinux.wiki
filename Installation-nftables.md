@@ -207,11 +207,10 @@ table inet filter {
 
 ```
 
-* **Monitoring** like SNMP, Zabbix, PRTG gets its own rules, which are loaded from the file `/etc/nftables/monitoring.nft`.
-* Each server receives the specific file `/etc/nftables/local.nft`, which contains rules for its desired use.
-
-* For **SmarterMail**, the mail server-specific ports must be allowed.
-* Rspamd doesn't require any separate settings.
+:small_blue_diamond: **Monitoring** like SNMP, Zabbix, PRTG gets its own rules, which are loaded from the file `/etc/nftables/monitoring.nft`.<br>
+:small_blue_diamond: Each server receives the specific file `/etc/nftables/local.nft`, which contains rules for its desired use.<br>
+:small_blue_diamond: For **SmarterMail**, the mail server-specific ports must be allowed.<br>
+:small_blue_diamond: Rspamd doesn't require any separate settings.<br>
 
 This is the file:
 ```

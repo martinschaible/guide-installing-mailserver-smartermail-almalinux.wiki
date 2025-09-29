@@ -150,6 +150,11 @@ If Rspamd is *not installed on the same server* as SmarterMail, the nginx config
 We'll test the configuration, but we won't start **nginx** yet.
 
 ## Configuration tests
+We check if the configuration of nginx is correct:
+
+```
+nginx -t
+```
 
 
 ## Next

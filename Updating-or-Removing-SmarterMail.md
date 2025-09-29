@@ -97,8 +97,8 @@ dnf remove clamav clamav-freshclam
 
 Two folders remain, which must be removed manually:
 ```
-rmdir dir1 /etc/clamd.d
-rmdir dir1 /etc/clamd.scan
+rmdir /etc/clamd.d
+rmdir /etc/clamd.scan
 ```
 
 Did I mention that I don't like ClamAV anyway?

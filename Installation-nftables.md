@@ -16,7 +16,196 @@ systemctl status nftables
 ```
 
 ## Configuration
-The firewall requires a **rule set**. Since I use **nftables** on all servers, I standardized the rules and stored them in different files. I left the original rules untouched:
+**nftables** provides a small basic configuration in the file `/etc/nftables/main.nft`. This could be modified and extended, but I don't. I prefer to leave the original files unchanged.
+
+Since I use **nftables** on all servers, I standardized the rules and stored them in different files.
+
+First, we modify the file `/etc/sysconfig/nftables.conf`. We prevent the file `/etc/nftables/main.nft` from being called and insert the line include '"/etc/nftables/core.nft"' instead:
+
+```
+#include "/etc/nftables/main.nft"
+
+include "/etc/nftables/core.nft"
+```
+
+The file `/etc/nftables/core.nft` is the basis of the configuration. Every server receives this
+```
+#!/usr/sbin/nft -f
+
+# ------------------------------------------------------------------------------
+# This is the core ruleset for all servers. 
+# Specific rules for a server are available in the file '/etc/nftables/local.nft'
+#
+# ------------------------------------------------------------------------------
+# I used this template:
+# - https://gbe0.com/pages/linux/nftables-configuration-templates/
+#
+# Wiki:
+# - https://wiki.nftables.org
+# - https://manpages.debian.org/bullseye/nftables/nft.8.en.html
+# 
+#
+# - List of available portnames (aliases): /etc/services
+#
+# - Load this by calling: 'nft -f /etc/nftables/core.nft'.
+# - View the loaded ruleset: 'nft list ruleset'
+#
+#
+# - CrowdSec or IPBan will add it's rules automatically after starting
+# ------------------------------------------------------------------------------
+# 1.3 |
+# ----|
+
+# ALL rules will be deleted first!
+# ------------------------------------------------------------------------------
+flush ruleset
+
+# Define Servers
+# ------------------------------------------------------------------------------
+# n/a 
+
+# Define External IP Addresses
+# ------------------------------------------------------------------------------
+define IP_EXTERNAL_NETFUSION = xxx.xxx.xxx.xxx
+
+# ------------------------------------------------------------------------------
+table inet filter {
+
+    # IPv4 IP's listed in this set will have all inbound IPv4 traffic dropped for 24 hours
+    # To add IP's to the set:
+    #   nft add element inet filter input_timeout_ipv4 '{ 192.0.2.1, 192.0.2.250 }'
+    set input_timeout_ipv4 {
+        type ipv4_addr
+        flags timeout, interval
+        timeout 1d
+    }
+
+    # IPv6 IP's listed in this set will have all inbound IPv6 traffic dropped for 24 hours
+    # To add IP's to the set:
+    #   nft add element inet filter input_timeout_ipv6 '{ 2001:0db8::4 }'
+    set input_timeout_ipv6 {
+        type ipv6_addr
+        flags timeout, interval
+        timeout 1d
+    }
+
+    # Create the counters for below rules
+    counter input_timeout_ipv4 {}
+    counter input_timeout_ipv6 {}
+    counter input_tcp_no_syn {}
+    counter input_tcp_scan_1 {}
+    counter input_tcp_scan_2 {}
+    counter input_tcp_scan_3 {}
+    counter input_tcp_scan_4 {}
+    counter input_invalid_state {}
+    counter input_icmpv6_required {}
+    counter input_icmpv6_ping {}
+    counter input_icmpv6_dropped {}
+    counter input_icmpv4_required {}
+    counter input_icmpv4_ping {}
+    counter input_icmpv4_dropped {}
+    counter input_traceroute {}
+    counter input_policy {}
+
+    chain forward {
+        # Drop everything
+        type filter hook forward priority 0; policy drop;
+    }
+
+    chain input {
+        # By default, drop all traffic unless it meets a filter criteria
+        # specified by the rules that follow below.
+        type filter hook input priority 0; policy drop;
+
+        # Drop traffic early
+        # ----------------------------------------------------------------------
+        ip saddr @input_timeout_ipv4 counter name input_timeout_ipv4 drop comment "Early drop IPv4 traffic from the prefixes listed in input_timeout_ipv4"
+        ip6 saddr @input_timeout_ipv6 counter name input_timeout_ipv6 drop comment "Early drop IPv6 traffic from the prefixes listed in input_timeout_ipv6"
+
+        # Allow all established connections
+        # ----------------------------------------------------------------------
+        ct state established,related accept comment "Allow established/related connections"
+
+        # Allow all loopback
+        # ----------------------------------------------------------------------
+        iif lo accept comment "Allow all traffic via loopback interface"
+
+        # Drop TCP traffic with invalid flags
+        # ----------------------------------------------------------------------
+        tcp flags != syn ct state new log prefix "New TCP without SYN: " counter name input_tcp_no_syn drop comment "Drop new connections that do not have the SYN TCP flag set"
+        tcp flags & (fin|syn) == (fin|syn) log prefix "Port scan 1: " counter name input_tcp_scan_1 drop comment "Drop common port scan traffic"
+        tcp flags & (syn|rst) == (syn|rst) log prefix "Port scan 2: " counter name input_tcp_scan_2 drop comment "Drop common port scan traffic"
+        tcp flags & (fin|syn|rst|psh|ack|urg) < (fin) log prefix "Port scan 3:" counter name input_tcp_scan_3 drop comment "Drop common port scan traffic"
+        tcp flags & (fin|syn|rst|psh|ack|urg) == (fin|psh|urg) log prefix "Port scan 4:" counter name input_tcp_scan_4 drop comment "Drop common port scan traffic"
+
+        # Drop invalid connection state traffic
+        # ----------------------------------------------------------------------
+        ct state invalid log flags all prefix "Invalid conntrack state: " counter name input_invalid_state drop comment "Drop traffic with invalid connection state"
+
+        # Allow SSH
+        # ----------------------------------------------------------------------
+        tcp dport ssh ct state new accept comment "Allow inbound TCP traffic for SSH"
+
+        # Allow Cockpit
+        # ----------------------------------------------------------------------
+        tcp dport 9090 ct state new accept comment "Allow inbound TCP traffic for Cockpit"
+
+        # Include monitoring
+        # ----------------------------------------------------------------------
+        include "/etc/nftables/monitoring.nft"
+
+        #
+        #
+
+        # Include server specific ports
+        # ----------------------------------------------------------------------
+        include "/etc/nftables/local.nft"
+
+        #
+        #
+
+        # Allow and rate limit required ICMPv6 types
+        # ----------------------------------------------------------------------
+        ip6 nexthdr icmpv6 icmpv6 type { destination-unreachable, ind-neighbor-advert, ind-neighbor-solicit,
+            mld-listener-query, mld-listener-reduction, mld-listener-report,
+            mld2-listener-report, nd-neighbor-advert, nd-neighbor-solicit,
+            nd-router-advert, nd-router-solicit, packet-too-big,
+            parameter-problem, time-exceeded } counter name input_icmpv6_required accept comment "Allow required ICMPv6 types without rate limit"
+        ip6 nexthdr icmpv6 icmpv6 type { echo-reply, echo-request } limit rate 250/second counter name input_icmpv6_ping accept comment "Rate limit IPv4 echo (ping)"
+        ip6 nexthdr icmpv6 log flags all prefix "Prohibited ICMPv6: " counter name input_icmpv6_dropped drop comment "Log and drop all other ICMPv6 types"
+
+        # Permit and rate limit required ICMPv4 types
+        # ----------------------------------------------------------------------
+        ip protocol icmp icmp type { destination-unreachable, source-quench, time-exceeded, parameter-problem } counter name input_icmpv6_required accept comment "Permit required ICMPv4 types without rate limit"
+        ip protocol icmp icmp type { echo-reply, echo-request } limit rate 250/second counter  name input_icmpv4_ping accept comment "Rate limit IPv4 echo (ping)"
+        ip protocol icmp log flags all prefix "Prohibited ICMPv4: " counter name input_icmpv4_dropped drop comment "Log and drop all other ICMPv4 types"
+
+        # Permit and rate limit traceroute
+        # ----------------------------------------------------------------------
+        udp dport 33434-33524 limit rate 50/second counter name input_traceroute accept comment "Rate limit traceroute"
+
+        # Drop unmatched traffic
+        # ---------------------------------------------------------------------- 
+        counter name input_policy log prefix "Default policy: "
+    }
+
+    chain output {
+        # Permit everything
+        # ----------------------------------------------------------------------
+        type filter hook output priority 0; policy accept
+
+        # Permit selected ports 
+        # ----------------------------------------------------------------------
+        # type filter hook output priority 0; policy drop;
+        # ct state related,established accept
+        # oif lo accept
+        # udp dport { 53, 123 } accept
+        # tcp dport { 53, 80, 443 } accept
+        # icmp type echo-request accept
+    }
+}
+
+```
 
 *
 *

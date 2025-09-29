@@ -1,7 +1,5 @@
 We need a configuration file for a reverse proxy. I created the file partially by using content from the example of the [Rspamd Documentation](https://rspamd.com/doc/quickstart.html#setting-up-the-webui).
  
-Create the file `/etc/nginx/conf.d/RspamdProxy.conf`. Add the content below and replace the value _rspamd.netfusion.ch_ with your domain:
-
 This is the server block. You need to adjust the following entries:<br>
 :small_blue_diamond: IP address.<br>
 :small_blue_diamond: Server name.<br>

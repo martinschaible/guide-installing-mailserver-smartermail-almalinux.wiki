@@ -208,7 +208,32 @@ table inet filter {
 ```
 
 * **Monitoring** like SNMP, Zabbix, PRTG gets its own rules, which are loaded from the file `/etc/nftables/monitoring.nft`.
-* Each server receives the specific file `/etc/nftables/local.nft`, which contains rules for its desired use:
+* Each server receives the specific file `/etc/nftables/local.nft`, which contains rules for its desired use.
+
+* For **SmarterMail**, the mail server-specific ports must be allowed.
+* Rspamd doesn't require any separate settings.
+
+This is the file:
+```
+# ------------------------------------------------------------------------------
+# This is the additional ruleset for a specific server.
+#
+# ----------------------|
+# Server: <HostName>    |
+# ------------------------------------------------------------------------------
+# 1.3 |
+# ----|
+
+# Allow http and https requests
+# ------------------------------------------------------------------------------
+tcp dport {http, https} ct state new accept comment "Allow inbound TCP traffic for websites"
+
+# Allow Access to Mail Services
+# ------------------------------------------------------------------------------
+tcp dport {smtp, 465, 587} accept comment "Allow inbound TCP traffic for EMail - SMTP"
+tcp dport {imap, imaps} accept comment "Allow inbound TCP traffic for EMail - IMAP"
+tcp dport {pop3, pop3s} accept comment "Allow inbound TCP traffic for EMail - POP3"
+```
 
 We can see the result right away:
 ```

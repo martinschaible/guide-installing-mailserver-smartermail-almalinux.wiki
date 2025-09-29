@@ -77,10 +77,14 @@ include /etc/nginx/sites-enabled/*.conf;
 **This configuration is server-wide, so it applies to all websites.**
 
 Finally, we start the service and check the status:
-
 ```
 systemctl start nginx
 systemctl status nginx
+```
+
+Now check whether the configuration is correct:
+```
+nginx -t
 ```
 
 ## Default Website
@@ -88,11 +92,6 @@ systemctl status nginx
 With this configuration, a [Test for modern Internet Standards](https://en.internet.nl) should pass nicely, with 80 percent achievable.<br>
 :point_right: This test can only be done after the first website has been created.
 
-Now check whether the configuration is correct:
-
-```
-nginx -t
-```
 
 ## Next
 :loudspeaker: nginx is ready and we create a proxy for the **SmarterMail WebMail** and **Rspamd**:<br><br>

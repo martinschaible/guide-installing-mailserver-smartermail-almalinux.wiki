@@ -88,7 +88,11 @@ nginx -t
 ```
 
 ## Default Website
+The **default host** for the web server **without SSL** is enabled. nginx would redirect a visitor to the first configured website. But we don't want that.
 
+We therefore create a **server block** for the default site with a certificate.
+
+## Tests
 With this configuration, a [Test for modern Internet Standards](https://en.internet.nl) should pass nicely, with 80 percent achievable.<br>
 :point_right: This test can only be done after the first website has been created.
 

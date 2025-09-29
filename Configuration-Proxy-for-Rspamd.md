@@ -2,50 +2,101 @@ We need a configuration file for a reverse proxy. I created the file partially b
  
 Create the file `/etc/nginx/conf.d/RspamdProxy.conf`. Add the content below and replace the value _rspamd.netfusion.ch_ with your domain:
 
+This is the server block. You need to adjust the following entries:<br>
+:small_blue_diamond: IP address.<br>
+:small_blue_diamond: Server name.<br>
+:small_blue_diamond: Certificate name.<br>
+:small_blue_diamond: Log file name.<br>
+:small_blue_diamond: Folder name for the certificate.<br>
+:small_blue_diamond: Folder name for the log files.<br>
+
 ```
 server {
-    add_header Strict-Transport-Security "max-age=31536000; includeSubdomains";
+    listen	111.111.111.111:80;
+    listen  [::]:80;
+    server_name	rspamd.mydomain.ch;
+
+    return 301 https://$host$request_uri;
+}
+
+server { 
+    listen  111.111.111.111 ssl;
+    listen	[::]:443 ssl;
+
+    http2 on;
+    server_name rspamd.mydomain.ch;
+
+    access_log          /var/log/nginx/domains/rspamd.mydomain.ch/access.log; 
+    error_log           /var/log/nginx/domains/rspamd.mydomain.ch/error.log; 
+
+    ssl_certificate     /etc/ssl/certs/star.mydomain.ch/star.mydomain.ch.bundle.crt;
+    ssl_certificate_key /etc/ssl/certs/star.mydomain.ch/star.mydomain.ch.key;
+
+    # Enable and verify OCSP stapling
+    ssl_stapling on;
+    ssl_stapling_verify on;
+    ssl_trusted_certificate /etc/ssl/certs/star.mydomain.ch/star.mydomain.ch.bundle.crt;
+    
+    # Configure DNS resolver for OCSP 
+    resolver 185.12.66.2 185.12.66.1 valid=60s;
+    resolver_timeout 10s;
+
+    add_header Strict-Transport-Security "max-age=63072000; includeSubDomains" always;
+    add_header X-Frame-Options DENY;
     add_header X-Content-Type-Options nosniff;
-    add_header X-Frame-Options SAMEORIGIN;
     add_header X-XSS-Protection "1; mode=block";
 
-    server_name rspamd.mydomain.ch;
-    
+    # Don't allow any robots
+    # --------------------------------------------------------------------------
+    location = /robots.txt {
+        add_header  Content-Type  text/plain;
+        return      200 "User-agent: *\nDisallow: /\n";
+    }
+
+    # Don't allow any robots
+    # --------------------------------------------------------------------------
+    location = /robots.txt {
+        add_header  Content-Type  text/plain;
+        return      200 "User-agent: *\nDisallow: /\n";
+    }
+
+    # Rspamd related settings
+    # --------------------------------------------------------------------------
     location / {
         root /usr/share/rspamd/www/;
         try_files $uri @proxy;
     }
 
     location @proxy {
-        proxy_pass  http://127.0.0.1:11334;
+        proxy_pass http://127.0.0.1:11334;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_set_header Host $http_host;
     }
-
-    listen 443 ssl; # managed by Certbot
-    ssl_certificate /etc/letsencrypt/live/rspamd.netfusion.ch/fullchain.pem; # managed by Certbot
-    ssl_certificate_key /etc/letsencrypt/live/rspamd.netfusion.ch/privkey.pem; # managed by Certbot
-    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
-    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
-}
-
-server {
-    if ($host = rspamd.mydomain.ch) {
-        return 301 https://$host$request_uri;
-    } # managed by Certbot
-
-
-    listen 80;
-        
-    server_name rspamd.netfusion.ch;
-    return 404; # managed by Certbot
 }
 ```
 
-We also need to create the directory for the log file:
+We save this configuration in a file in the folder `/etc/nginx/sites-enabled`.<br>
+:point_right: I usually use the domain name as the file name, for example, `rspamd.mydomain.ch.conf`.
+
+However, nginx cannot read files from this folder. We enable the file with a **symbolic link**:
+
 ```
-mkdir /var/log/nginx/rspamd.mydomain.ch
+mkdir /etc/nginx/sites-available
+mkdir /etc/nginx/sites-enabled
+ln -s /etc/nginx/sites-available/rspamd.mydomain.ch.conf /etc/nginx/sites-enabled/
 ```
+
+We also need to create the directory for the **log files**:
+
+```
+mkdir /var/log/nginx/domains/rspamd.mydomain.ch
+```
+
+The configuration is very similar to the configuration of the proxy for SmarterMail.
+
+(https://github.com/martinschaible/guide-installing-mailserver-smartermail-almalinux/wiki/Configuration-Proxy-for-SmarterMail#avoid-certificate-chain-errors-with-nginx)
 
 Start nginx now:
 ```

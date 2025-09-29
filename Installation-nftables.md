@@ -63,7 +63,7 @@ Finally, we create the file `/etc/lograte.d/nftables` with the following content
 }
 ```
 
-🧯 Unfortunately, this isn't working as intended yet. The problem will be investigated and resolved soon.
+🧯 Unfortunately, this log rotation isn't working as intended yet. The problem will be investigated and resolved soon.
 
 ## Next
 :loudspeaker: Now we continue with this: We install and configure **nginx**:<br><br>

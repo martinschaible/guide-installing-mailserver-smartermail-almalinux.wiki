@@ -147,6 +147,10 @@ server {
 
 ## Configuration tests
 
+Start nginx now:
+```
+systemctl start nginx
+```
 
 ## Next
 :loudspeaker: **Rspamd** also requires a proxy:<br><br>

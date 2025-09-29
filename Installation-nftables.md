@@ -20,7 +20,7 @@ systemctl status nftables
 
 Since I use **nftables** on all servers, I standardized the rules and stored them in different files.
 
-First, we modify the file `/etc/sysconfig/nftables.conf`. We prevent the file `/etc/nftables/main.nft` from being called and insert the line include '"/etc/nftables/core.nft"' instead:
+First, we modify the file `/etc/sysconfig/nftables.conf`. We prevent the file `/etc/nftables/main.nft` from being called and insert the line include `"/etc/nftables/core.nft"` instead:
 
 ```
 #include "/etc/nftables/main.nft"
@@ -28,7 +28,7 @@ First, we modify the file `/etc/sysconfig/nftables.conf`. We prevent the file `/
 include "/etc/nftables/core.nft"
 ```
 
-The file `/etc/nftables/core.nft` is the basis of the configuration. Every server receives this
+The file `/etc/nftables/core.nft` is the basis of the configuration. Every server receives this file:
 ```
 #!/usr/sbin/nft -f
 
@@ -207,9 +207,8 @@ table inet filter {
 
 ```
 
-*
-*
-
+* **Monitoring** like SNMP, Zabbix, PRTG gets its own rules, which are loaded from the file `/etc/nftables/monitoring.nft`.
+* Each server receives the specific file `/etc/nftables/local.nft`, which contains rules for its desired use:
 
 We can see the result right away:
 ```

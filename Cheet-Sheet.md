@@ -2,7 +2,7 @@
 
 ### Directories
 
-SmarterMail lives in the following directories:
+SmarterMail lives in the following directories:<br>
 :file_folder: /etc/smartermail<br>
 :file_folder: /var/lib/smartermail<br>
 

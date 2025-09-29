@@ -23,18 +23,6 @@ The service should start automatically at system startup:
 systemctl enable nginx
 ```
 
-Now we check if the configuration of nginx is correct:
-
-```
-nginx -t
-```
-
-nginx can now be started for the first time. We'll check right away whether everything is OK.
-```
-systemctl start nginx
-systemctl status nginx
-```
-
 ## Configuration
 Without measures, an **SSL test** will only result in a **B rating**. Old and weak **ciphers** must be avoided. Therefore, we provide nginx with a list of **current ciphers** and a **modern SSL configuration** with:
 
@@ -88,10 +76,10 @@ include /etc/nginx/sites-enabled/*.conf;
 
 **This configuration is server-wide, so it applies to all websites.**
 
-Finally, we restart the service and check the status:
+Finally, we start the service and check the status:
 
 ```
-systemctl restart nginx
+systemctl start nginx
 systemctl status nginx
 ```
 
@@ -99,6 +87,12 @@ systemctl status nginx
 
 With this configuration, a [Test for modern Internet Standards](https://en.internet.nl) should pass nicely, with 80 percent achievable.<br>
 :point_right: This test can only be done after the first website has been created.
+
+Now check whether the configuration is correct:
+
+```
+nginx -t
+```
 
 ## Next
 :loudspeaker: nginx is ready and we create a proxy for the **SmarterMail WebMail** and **Rspamd**:<br><br>

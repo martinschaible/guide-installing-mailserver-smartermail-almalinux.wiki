@@ -20,7 +20,7 @@ systemctl status nftables
 
 Since I use **nftables** on all servers, I standardized the rules and stored them in different files.
 
-First, we modify the file `/etc/sysconfig/nftables.conf`. We prevent the file `/etc/nftables/main.nft` from being called and insert the line include `"/etc/nftables/core.nft"` instead:
+First, we modify the file `/etc/sysconfig/nftables.conf`. We prevent the file `/etc/nftables/main.nft` from being called and insert the line include `"/etc/nftables/core.nft"` instead. The firewall reads this file when it starts.
 
 ```
 #include "/etc/nftables/main.nft"
@@ -28,7 +28,11 @@ First, we modify the file `/etc/sysconfig/nftables.conf`. We prevent the file `/
 include "/etc/nftables/core.nft"
 ```
 
-The file `/etc/nftables/core.nft` is the basis of the configuration. Every server receives this file:
+The file `/etc/nftables/core.nft` is the basis of the configuration. Every server receives this file.
+
+* Inbound access is limited to the port for SSH access and monitoring.
+* All outbound ports are allowed. This could be further restricted.
+
 ```
 #!/usr/sbin/nft -f
 
@@ -232,6 +236,13 @@ tcp dport {http, https} ct state new accept comment "Allow inbound TCP traffic f
 tcp dport {smtp, 465, 587} accept comment "Allow inbound TCP traffic for EMail - SMTP"
 tcp dport {imap, imaps} accept comment "Allow inbound TCP traffic for EMail - IMAP"
 tcp dport {pop3, pop3s} accept comment "Allow inbound TCP traffic for EMail - POP3"
+```
+
+:point_right: Don’t worry: You can download the files from here.
+
+Now let’s load the new ruleset:
+```
+nft -f /etc/nftables/core.nft
 ```
 
 We can see the result right away:

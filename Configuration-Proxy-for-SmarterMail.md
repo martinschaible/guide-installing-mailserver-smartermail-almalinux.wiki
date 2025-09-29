@@ -145,12 +145,12 @@ server {
 }
 ```
 
+If Rspamd is *not installed on the same server* as SmarterMail, the nginx configuration is complete.
+
+We'll test the configuration, but we won't start **nginx** yet.
+
 ## Configuration tests
 
-Start nginx now:
-```
-systemctl start nginx
-```
 
 ## Next
 :loudspeaker: **Rspamd** also requires a proxy:<br><br>

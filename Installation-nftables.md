@@ -255,7 +255,7 @@ Better: The rule set can be conveniently read in a text file:
 nft list ruleset >/tmp/ruleset.txt
 ```
 
-### Apply rule set at startup
+The firewall is now fully configured.
 
 ### Log Rotate
 Finally, we create the file `/etc/lograte.d/nftables` with the following content:

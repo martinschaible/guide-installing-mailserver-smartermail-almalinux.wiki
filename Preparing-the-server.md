@@ -78,11 +78,11 @@ systemctl status cockpit
 The website should now be accessible at `https://<hostname>:9090`.
 
 ### Tools
-I install these useful tools on each server:
-* **Fastfetch** displays basic system information in a nice format.
-* **Htop** displays a dynamic overview of running processes and used system resources.
-* **netstat** is a powerful network utility tool used to display network stuff.
-*  **Tar** isn't actually preinstalled on AlmaLinux.
+I install these useful tools on each server:<br>
+:small_blue_diamond: **Fastfetch** displays basic system information in a nice format.<br>
+:small_blue_diamond: **Htop** displays a dynamic overview of running processes and used system resources.<br>
+:small_blue_diamond: **netstat** is a powerful network utility tool used to display network stuff.<br>
+:small_blue_diamond:  **Tar** isn't actually preinstalled on AlmaLinux.<br>
 
 ```
 dnf install fastfetch htop netstat tar
@@ -120,7 +120,7 @@ dnf clean all
 :herb: My old Windows trauma now suggests restarting the server.<br>
 
 ### What's missing?
-Now it's time to install the following:
+Now it's time to install the following:<br>
 :small_blue_diamond: Backup<br>
 :small_blue_diamond: Monitoring client<br>
 :small_blue_diamond: Application Firewall client<br>

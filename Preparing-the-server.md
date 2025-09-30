@@ -121,9 +121,9 @@ dnf clean all
 
 ### What's missing?
 Now it's time to install the following:
-- Backup
-- Monitoring client
-- Application Firewall client
+:small_blue_diamond: Backup<br>
+:small_blue_diamond: Monitoring client<br>
+:small_blue_diamond: Application Firewall client<br>
 
 I'll leave these things up to you.
 

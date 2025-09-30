@@ -16,7 +16,6 @@ Before you start the installation, change to the `/tmp` folder. Curl downloads t
 
 ```
 cd /tmp
-
 curl -O https://downloads.smartertools.com/smartermail/100.0.9399/smartermail_9399
 chmod +x smartermail_9399
 sudo ./smartermail_9399 install

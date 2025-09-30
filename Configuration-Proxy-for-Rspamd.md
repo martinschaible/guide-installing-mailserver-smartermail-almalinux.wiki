@@ -10,15 +10,15 @@ This is the server block. You need to adjust the following entries:<br>
 
 ```
 server {
-    listen	111.111.111.111:80;
-    listen  [::]:80;
+    listen  <IP-AddressIPv4>:80;
+    listen  <IP-AddressIPv6>:80;
     server_name	rspamd.mydomain.ch;
 
     return 301 https://$host$request_uri;
 }
 
 server { 
-    listen  111.111.111.111 ssl;
+    listen  <IP-AddressIPv4> ssl;
     listen	[::]:443 ssl;
 
     http2 on;

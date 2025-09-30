@@ -70,7 +70,7 @@ flush ruleset
 
 # Define External IP Addresses
 # ------------------------------------------------------------------------------
-define IP_EXTERNAL_NETFUSION = xxx.xxx.xxx.xxx
+# n/a
 
 # ------------------------------------------------------------------------------
 table inet filter {

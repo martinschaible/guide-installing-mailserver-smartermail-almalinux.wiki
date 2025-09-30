@@ -59,7 +59,7 @@ Fortunately, the installer of SmarterMail doesn't delete everything.
 
 :thumbsup: Data and configuration files remain untouched.
 
-These folders are affected:
+These folders are affected:<br>
 :file_folder: /var/lib/smartermail/Certificates<br>
 :file_folder: /var/lib/smartermail/Domains<br>
 :file_folder: /var/lib/smartermail/Logs<br>

@@ -94,7 +94,7 @@ This has the advantage that the next time you start the SmarterMail service, a *
 
 
 ### Disabling or removing ClamAV
-You can disable **ClamAV** in WebMail later.
+:point_right: You can disable **ClamAV** in WebMail later.
 
 Guess how much RAM ClamAV requires? It uses up **1.3 GB** of RAM. In comparison, SmarterMail and Rspamd use just around 200 MB.
 

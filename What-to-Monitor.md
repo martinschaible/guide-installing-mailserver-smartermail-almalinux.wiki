@@ -4,7 +4,7 @@ But I'm sure you're using monitoring software like **Zabbix** or **PRTG**, right
 :boom: **A mail server must be monitored**. Period.
 
 I use **Zabbix**. When adding a new server, you should assign it the **ICMP Ping** and **Linux by Zabbix agent** templates.
-This will monitor the most important values.
+This already monitors many values ​​from the operating system.
 
 In addition, there are specific values ​​such as:<br>
 :small_blue_diamond: nginx Service<br>

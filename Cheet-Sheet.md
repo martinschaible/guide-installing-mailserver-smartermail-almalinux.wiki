@@ -20,7 +20,8 @@ Rspamd lives in the following directories:
 :file_folder: /usr/share/rspamd<br>
 :file_folder: /var/lib/rspamd<br>
 
-:heavy_exclamation_mark: We *only* change files in the folders `/etc/rspamd/local.d` and `/etc/rspamd/override.d`:heavy_exclamation_mark:
+:small_blue_diamond: Rspamd stores its statistics, which can be seen on the dashboard, in the file `/var/lib/rspamd/stats.ucl` <br>
+:heavy_exclamation_mark: We *only* change files in the folders `/etc/rspamd/local.d` and `/etc/rspamd/override.d`.<br>
 
 Rspamd can display the complete configuration.
 The information is so large that we're redirecting it to a file:

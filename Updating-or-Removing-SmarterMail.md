@@ -57,9 +57,7 @@ Note: The following dependencies, if installed, may not have been removed from y
 ## Leftovers after uninstallation
 Fortunately, the installer of SmarterMail doesn't delete everything.
 
-:thumbsup: Data and configuration files remain untouched.
-
-These folders are affected:<br>
+These folders remain:<br>
 :file_folder: /var/lib/smartermail/Certificates<br>
 :file_folder: /var/lib/smartermail/Domains<br>
 :file_folder: /var/lib/smartermail/Logs<br>

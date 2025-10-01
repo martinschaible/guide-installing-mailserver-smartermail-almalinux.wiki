@@ -95,9 +95,11 @@ nginx -T
 This test checks the syntax of the configuration files, but nothing more.
 
 ## Default Website
-The **default host** for the web server **without SSL** is enabled. nginx would redirect a visitor to the first configured website. But we don't want that.
+The **default host** for the web server **without SSL** is enabled. nginx would redirect a visitor to the **first configured website**. I think we don't want that.
 
-We therefore create a **server block** for the default site with a certificate.
+That's why we create a **server block** for the default site **with a certificate**.
+
+
 
 ## Tests
 Using the default domain, we can perform some tests to ensure that nginx is well configured. This gives us the basis for the two proxies.

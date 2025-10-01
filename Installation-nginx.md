@@ -87,6 +87,13 @@ Now check whether the configuration is correct:
 nginx -t
 ```
 
+Another test lists the configuration as nginx reads it. Note the _capital T_:
+```
+nginx -T
+```
+
+This test checks the syntax of the configuration files, but nothing more.
+
 ## Default Website
 The **default host** for the web server **without SSL** is enabled. nginx would redirect a visitor to the first configured website. But we don't want that.
 

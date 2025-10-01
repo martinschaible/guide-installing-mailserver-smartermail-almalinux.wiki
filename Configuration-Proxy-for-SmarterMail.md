@@ -117,7 +117,7 @@ I'm creating the folder `domains` folder because that's how our **DirectAdmin co
 
 ## Avoid certificate chain errors with nginx
 
-To avoid a **certificate chain** error, the certificate must be merged with the **bundle file**:
+To avoid a **certificate chain** error, the certificate must be merged with the **intermediate Certificates**:
 
 ```
 cat star.mydomain.ch.crt star.mydomain.ch.ca-bundle >> star.mydomain.ch.bundle.crt

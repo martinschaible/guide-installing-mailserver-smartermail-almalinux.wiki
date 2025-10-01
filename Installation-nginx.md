@@ -2,10 +2,10 @@
 
 This raises the question of why **nginx** should be used instead of the included web server of SmarterMail.
 
-* No one has any real experience with **Kestrel**. This web server is part of **ASP.NET Core**.
-* nginx is flexible, and customizations can be made without much headache.
-* nginx can be easily monitored and protected by common application firewalls.
-* If **Rspamd** is running on the same server, **nginx must be used anyway**. Rspamd also requires a proxy.
+:small_blue_diamond: No one has any real experience with **Kestrel**. This web server is part of **ASP.NET Core**.<br>
+:small_blue_diamond: nginx is flexible, and customizations can be made without much headache.<br>
+:small_blue_diamond: nginx can be easily monitored and protected by common application firewalls.<br>
+:small_blue_diamond: If **Rspamd** is running on the same server, **nginx must be used anyway**. Rspamd also requires a proxy.<br>
 
 Here we'll configure the basic nginx configuration, which has nothing to do with SmarterMail or Rspamd.
 
@@ -93,11 +93,11 @@ The **default host** for the web server **without SSL** is enabled. nginx would 
 We therefore create a **server block** for the default site with a certificate.
 
 ## Tests
-First, we test whether everything is OK with the certificate and the cyphers. To do this, we call the [SSL Server Test](https://www.ssllabs.com/ssltest/). An **A+ rating** must be possible.
+Using the default domain, we can perform some tests to ensure that nginx is well configured. This gives us the basis for the two proxies.
 
-Now comes a rather tough test: [Test for modern Internet Standards](https://en.internet.nl) should pass nicely, with **80 percen*t achievable.<br>
-:point_right: This test can only be done after the first website has been created.
+:small_blue_diamond: F rst, we test whether everything is OK with the certificate and the cyphers. To do this, we call the [SSL Server Test](https://www.ssllabs.com/ssltest/). An **A+ rating** must be possible.<br>
 
+:small_blue_diamond: Now comes a rather tough test: [Test for modern Internet Standards](https://en.internet.nl) should pass nicely, with **80 percent** achievable. If the domain name is signed with DNSSEC, almost 100% should be possible.<br>
 
 ## Next
 :loudspeaker: nginx is ready and we create a proxy for the **SmarterMail WebMail** and **Rspamd**:<br><br>

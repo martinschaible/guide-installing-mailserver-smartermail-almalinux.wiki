@@ -8,6 +8,8 @@ This is the server block. You need to adjust the following entries:<br>
 :small_blue_diamond: Folder name for the certificate.<br>
 :small_blue_diamond: Folder name for the log files.<br>
 
+:boom: Is **IPv6 support** really necessary for **Web Administration**? No, not really. You can remove those two lines without any disadvantages.
+
 ```
 server {
     listen  <IP-AddressIPv4>:80;

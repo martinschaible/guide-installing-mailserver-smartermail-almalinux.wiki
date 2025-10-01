@@ -1,3 +1,5 @@
+:pushpin: This page is under construction and we are still testing. The information may be incorrect and incomplete.
+
 Some spam checks can be performed by **Rspamd** and **SmarterMail**. We now need to decide who will handle which tasks.<br>
 The checks affected are:
 * Greylisting

@@ -8,12 +8,14 @@ The proxy configuration from SmarterTools works nicely and is complete. I tweake
 :small_orange_diamond: I've adjusted the order as we do in other projects. However, this is purely cosmetic.<br>
 
 This is the server block. You need to adjust the following entries:<br>
-:small_blue_diamond: IP address.<br>
+:small_blue_diamond: IP addresses.<br>
 :small_blue_diamond: Server name.<br>
 :small_blue_diamond: Certificate name.<br>
 :small_blue_diamond: Log file name.<br>
 :small_blue_diamond: Folder name for the certificate.<br>
 :small_blue_diamond: Folder name for the log files.<br>
+
+:boom: Is **IPv6 support** really necessary for webmail? No, not really. You can remove those two lines without any disadvantages.
 
 ```
 server {

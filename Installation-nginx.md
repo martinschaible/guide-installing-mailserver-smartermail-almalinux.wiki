@@ -93,7 +93,9 @@ The **default host** for the web server **without SSL** is enabled. nginx would 
 We therefore create a **server block** for the default site with a certificate.
 
 ## Tests
-With this configuration, a [Test for modern Internet Standards](https://en.internet.nl) should pass nicely, with 80 percent achievable.<br>
+First, we test whether everything is OK with the certificate and the cyphers. To do this, we call the [SSL Server Test](https://www.ssllabs.com/ssltest/). An **A+ rating** must be possible.
+
+Now comes a rather tough test: [Test for modern Internet Standards](https://en.internet.nl) should pass nicely, with **80 percen*t achievable.<br>
 :point_right: This test can only be done after the first website has been created.
 
 

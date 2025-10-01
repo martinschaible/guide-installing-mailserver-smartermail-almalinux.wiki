@@ -105,6 +105,3 @@ systemctl start nginx
 
 ## Links:
 :link: [Rspamd Documentation](https://docs.rspamd.com)
-
-:link: [SSL Server Test](https://www.ssllabs.com/ssltest/)<br>
-:link: [Test for modern Internet Standards](https://en.internet.nl)<br>

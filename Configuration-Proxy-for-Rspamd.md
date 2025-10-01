@@ -9,7 +9,8 @@ This is the server block. You need to adjust the following entries:<br>
 :small_blue_diamond: Folder name for the log files.<br>
 
 :boom: Is **IPv6 support** really necessary for the **Web Interface**? No, not really. You can remove those two lines without any disadvantages.<br>
-:boom: It's important to note that **Rspamd** needs the proxy not only for **Web Interface**?, but also for **general communication**. Rspamd won't work without a proxy at all.
+:boom: It's important to note that **Rspamd** needs the proxy not only for **Web Interface**?, but also for **general communication**. Rspamd won't work without a proxy at all.<br>
+
 ```
 server {
     listen  <IP-AddressIPv4>:80;

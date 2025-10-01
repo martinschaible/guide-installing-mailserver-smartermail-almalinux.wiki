@@ -18,14 +18,15 @@ This is the server block. You need to adjust the following entries:<br>
 ```
 server {
     listen  <IP-AddressIPv4>:80; 
-    listen  <IP-AddressIPv6>:80;
+    listen  [<IP-AddressIPv6>]:80;
     server_name	webmail.mydomain.ch;
 
     return 301 https://$host$request_uri;
 }
 
 server { 
-    listen <IP-AddressIPv4>:443 ssl; 
+    listen  <IP-AddressIPv4>:443 ssl; 
+    listen  [<IP-AddressIPv6>]:443 ssl;
 
     http2 on;
     server_name webmail.mydomain.ch, autodiscover.mydomain.ch;

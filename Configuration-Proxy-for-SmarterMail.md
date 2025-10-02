@@ -36,12 +36,14 @@ server {
     access_log          /var/log/nginx/domains/webmail.mydomain.ch/access.log; 
     error_log           /var/log/nginx/domains/webmail.mydomain.ch/error.log; 
 
+    # Provide the full certificate chain to clients (Certificate + Intermediate)
     ssl_certificate     /etc/ssl/certs/mydomain.ch/star.mydomain.ch.bundle.crt;
     ssl_certificate_key /etc/ssl/certs/mydomain.ch/star.mydomain.ch.key;
 
     # Enable and verify OCSP stapling
     ssl_stapling on;
     ssl_stapling_verify on;
+    # Required for proper OCSP stapling verification (Root CA + Intermediate)
     ssl_trusted_certificate /etc/ssl/certs/star.mydomain.ch/star.mydomain.ch.bundle.crt;
     
     # Configure DNS resolver for OCSP 

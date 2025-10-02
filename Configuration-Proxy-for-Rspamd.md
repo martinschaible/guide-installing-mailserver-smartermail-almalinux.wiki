@@ -93,7 +93,7 @@ We also need to create the directory for the **log files**:
 mkdir /var/log/nginx/domains/rspamd.mydomain.ch
 ```
 
-If rspamd is not installed on the same server as SmarterMail, you should definitely follow [these instructions](https://github.com/martinschaible/guide-installing-mailserver-smartermail-almalinux/wiki/Configuration-Proxy-for-SmarterMail#avoid-certificate-chain-errors-with-nginx)
+If rspamd is not installed on the same server as SmarterMail, you should definitely follow [these instructions](https://github.com/martinschaible/guide-installing-mailserver-smartermail-almalinux/wiki/Configuration-Proxy-for-SmarterMail#avoid-certificate-chain-errors-with-nginx).
 
 ## Configuration tests
 

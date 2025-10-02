@@ -143,8 +143,8 @@ This file is used instead of the certificate file and is entered into the host's
 
 ```
 server {
-    ssl_certificate     /etc/ssl/certs/mydomain.ch/mydomain.ch.bundle.crt;
-    ssl_certificate_key /etc/ssl/certs/mydomain.ch/mydomain.ch.key;
+    ssl_certificate     /etc/ssl/certs/mydomain.ch/star.mydomain.ch.bundle.crt;
+    ssl_certificate_key /etc/ssl/certs/mydomain.ch/star.mydomain.ch.key;
 }
 ```
 

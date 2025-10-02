@@ -126,17 +126,9 @@ To avoid a **certificate chain** error, the certificate must be merged with the 
 cat star.mydomain.ch.crt star.mydomain.ch.ca-bundle >> star.mydomain.ch.bundle.crt
 ```
 
-This can, of course, also be done with an editor, which avoids the following problem: The **cat** command doesn't insert a line break between the two files.
+The cat command is nice, but it doesn't insert a new line between the two certificates.
 
-The generated file must be opened with an editor, and a line break must be inserted at the correct location:
-
-The line
-```
------END CERTIFICATE----------BEGIN CERTIFICATE-----
-```
-
-becomes:
-
+That's why I prefer to use an editor. Copy the certificate into a new file, star.mydomain.ch.bundle.crt. Open it with the editor and paste the contents of the intermediate certificate below. Make sure you insert a line break. It should then look like this:
 ```
 -----END CERTIFICATE-----
 -----BEGIN CERTIFICATE-----

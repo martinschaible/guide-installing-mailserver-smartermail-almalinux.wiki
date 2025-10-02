@@ -133,6 +133,7 @@ That's why I prefer to use an editor.
 :white_check_mark: Copy the certificate into a new file, `star.mydomain.ch.bundle.crt`.<br>
 :white_check_mark: Open it with the editor and paste the contents of the **intermediate and root Certificate** at the end of the file.<br>
 :white_check_mark: Make sure you insert a line break. It should then look like this:<br>
+
 ```
 -----END CERTIFICATE-----
 -----BEGIN CERTIFICATE-----

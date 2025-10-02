@@ -120,7 +120,7 @@ I'm creating the folder `domains` folder because that's how our **DirectAdmin co
 
 ## Avoid certificate chain errors with nginx
 
-To avoid a **certificate chain** error, the certificate must be merged with the **intermediate Certificates**:
+To avoid a **certificate chain** error, the certificate must be merged with the **intermediate and root Certificate**:
 
 ```
 cat star.mydomain.ch.crt star.mydomain.ch.ca-bundle >> star.mydomain.ch.bundle.crt
@@ -128,7 +128,11 @@ cat star.mydomain.ch.crt star.mydomain.ch.ca-bundle >> star.mydomain.ch.bundle.c
 
 The cat command is nice, but it doesn't insert a new line between the two certificates.
 
-That's why I prefer to use an editor. Copy the certificate into a new file, star.mydomain.ch.bundle.crt. Open it with the editor and paste the contents of the intermediate certificate below. Make sure you insert a line break. It should then look like this:
+That's why I prefer to use an editor.
+
+:white_check_mark: Copy the certificate into a new file, `star.mydomain.ch.bundle.crt`.<br>
+:white_check_mark: Open it with the editor and paste the contents of the **intermediate and root Certificate** at the end of the file.<br>
+:white_check_mark: Make sure you insert a line break. It should then look like this:<br>
 ```
 -----END CERTIFICATE-----
 -----BEGIN CERTIFICATE-----

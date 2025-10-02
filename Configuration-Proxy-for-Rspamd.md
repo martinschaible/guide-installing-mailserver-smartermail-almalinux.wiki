@@ -17,6 +17,7 @@ server {
     listen  [<IP-AddressIPv6>]:80;
     server_name	rspamd.mydomain.ch;
 
+    # Redirect all HTTP requests to HTTPS with a 301 Moved Permanently response.
     return 301 https://$host$request_uri;
 }
 

@@ -148,7 +148,7 @@ server {
 }
 ```
 
-However, nginx cannot read files from this folder. We enable the file with a **symbolic link**:
+However, nginx does not read files from this folder. We enable the file with a **symbolic link**:
 ```
 mkdir /etc/nginx/sites-enabled
 ln -s /etc/nginx/sites-available/default.conf /etc/nginx/sites-enabled/

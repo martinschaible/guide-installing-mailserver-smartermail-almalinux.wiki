@@ -99,6 +99,53 @@ The **default host** for the web server **without SSL** is enabled. nginx would 
 
 That's why we create a **server block** for the default site **with a certificate**.
 
+First, we expand the server block for the non-SSL configuration. We want to redirect to thr SSL-protected page. To do this, we create the file `/etc/nginx/default.d/default.conf` with the following content:
+
+```
+    # Redirect all HTTP requests to HTTPS with a 301 Moved Permanently response.
+    return 301 https://$host$request_uri;
+```
+
+Then we create the file `default.conf` in the folder `/etc/nginx/sites-available` and add this content to it:
+```
+server { 
+    listen  443 ssl;
+    listen  [::1]:443 ssl;
+
+    http2 on;
+    server_name _;
+
+    ssl_certificate     /etc/ssl/certs/star.yourdomain.ch/star.netfusion.ch.bundle.crt;
+    ssl_certificate_key /etc/ssl/certs/star.yourdomain.ch/star.netfusion.ch.key;
+
+    #ssl_session_cache shared:SSL:1m;
+    #ssl_session_timeout  10m;
+    
+    # Don't allow any robots
+    # --------------------------------------------------------------------------
+    location = /robots.txt {
+        add_header  Content-Type  text/plain;
+        return      200 "User-agent: *\nDisallow: /\n";
+    }
+
+    # Host related settings
+    # --------------------------------------------------------------------------
+    root    /usr/share/nginx/html;
+
+}
+```
+
+However, nginx cannot read files from this folder. We enable the file with a **symbolic link**:
+```
+mkdir /etc/nginx/sites-enabled
+ln -s /etc/nginx/sites-available/default.conf /etc/nginx/sites-enabled/
+```
+
+Finally, we restart nginx:
+
+```
+systemctl start nginx
+```
 
 
 ## Tests

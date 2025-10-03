@@ -121,6 +121,19 @@ server {
     #ssl_session_cache shared:SSL:1m;
     #ssl_session_timeout  10m;
     
+    # Enable and verify OCSP stapling
+    ssl_stapling on;
+    ssl_stapling_verify on;
+    # Required for proper OCSP stapling verification (Root CA + Intermediate)
+    ssl_trusted_certificate /etc/ssl/certs/star.netfusion.ch/star.netfusion.ch.ca-bundle;
+    
+    # Configure DNS resolver for OCSP 
+    resolver 185.12.66.2 185.12.66.1 valid=60s;
+    resolver_timeout 10s;
+
+    # Enable HSTS (63072000 seconds = 2 Years)
+    add_header Strict-Transport-Security "max-age=63072000" always;
+
     # Don't allow any robots
     # --------------------------------------------------------------------------
     location = /robots.txt {

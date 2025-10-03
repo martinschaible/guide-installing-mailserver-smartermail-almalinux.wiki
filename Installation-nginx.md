@@ -144,7 +144,7 @@ ln -s /etc/nginx/sites-available/default.conf /etc/nginx/sites-enabled/
 Finally, we restart nginx:
 
 ```
-systemctl start nginx
+systemctl restart nginx
 ```
 
 

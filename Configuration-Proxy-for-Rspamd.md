@@ -76,7 +76,7 @@ server {
 
 :point_right: The configuration is very similar to the proxy configuration for SmarterMail, which makes life a little easier for us.
 
-We save this configuration in a file in the folder `/etc/nginx/sites-enabled`.<br>
+We save this configuration in a file in the folder `/etc/nginx/sites-available`.<br>
 :point_right: I usually use the domain name as the file name, for example, `rspamd.mydomain.ch.conf`.
 
 However, nginx cannot read files from this folder. We enable the file with a **symbolic link**:

@@ -51,7 +51,9 @@ server {
     resolver 185.12.66.2 185.12.66.1 valid=60s;
     resolver_timeout 10s;
 
-    add_header Strict-Transport-Security "max-age=63072000; includeSubDomains" always;
+    # Enable HSTS (63072000 seconds = 2 Years)
+    add_header Strict-Transport-Security "max-age=63072000" always;
+
     add_header X-Frame-Options DENY;
     add_header X-Content-Type-Options nosniff;
     add_header X-XSS-Protection "1; mode=block";

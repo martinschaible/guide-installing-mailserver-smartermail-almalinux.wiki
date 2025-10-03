@@ -100,7 +100,7 @@ server {
 :boom: We never ever add stuff directly in the file `/etc/nginx/nginx.conf`.<br>
 There is a much better way to add stuff to the nginx configuration.<br>
 
-We save this configuration in a file in the folder `/etc/nginx/sites-enabled`.<br>
+We save this configuration in a file in the folder `/etc/nginx/sites-available`.<br>
 :point_right: I usually use the domain name as the file name, for example, `webmail.mydomain.ch.conf`.
 
 However, nginx cannot read files from this folder. We enable the file with a **symbolic link**:

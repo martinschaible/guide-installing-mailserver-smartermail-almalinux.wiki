@@ -160,6 +160,7 @@ Finally, we restart nginx:
 systemctl restart nginx
 ```
 
+**HSTS** and **OCSP stapling** are obviously not needed for this site. Actually, the entire default server isn't needed. For me, this host is also a honeypot for attackers. They like to attack the default server and run into the arms of the **application firewall** :bomb:.
 
 ## Tests
 Using the default domain, we can perform some tests to ensure that nginx is well configured. This gives us the basis for the two proxies.

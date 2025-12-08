@@ -39,6 +39,37 @@ root:		technik@mydomain.ch
 
 ## Installing tools and dependencies
 
+### EPEL Repository
+The EPEL repository is required for installing additional packages and software.
+**SmarterMail** and **Rspamd** require packages available in this repository.
+The EPEL Repository belongs on every server anyway. Let's install it:
+
+```
+dnf install epel-release
+dnf config-manager --enable epel
+```
+
+The CodeReady Builder (CRB) repository still needs to be deployed:
+
+```
+/usr/bin/crb enable
+```
+
+Now let’s check if the repositories are really available:
+
+```
+dnf repolist
+```
+
+Finally, it’s time to update the system. After the update, the downloaded software packages can be deleted from the cache. This saves a bit of storage space.
+
+```
+dnf update
+dnf clean all
+```
+
+:herb: My old Windows trauma now suggests restarting the server.<br>
+
 ### Midnight Commander
 I'm not against the command line. After all, we work with Linux here. But **Midnight Commander** does make everyday life easier. That's why I always install it:
 ```
@@ -88,36 +119,7 @@ I install these useful tools on each server:<br>
 dnf install fastfetch htop netstat tar
 ```
 
-### EPEL Repository
-The EPEL repository is required for installing additional packages and software.
-**SmarterMail** and **Rspamd** require packages available in this repository.
-The EPEL Repository belongs on every server anyway. Let's install it:
 
-```
-dnf install epel-release
-dnf config-manager --enable epel
-```
-
-The CodeReady Builder (CRB) repository still needs to be deployed:
-
-```
-/usr/bin/crb enable
-```
-
-Now let’s check if the repositories are really available:
-
-```
-dnf repolist
-```
-
-Finally, it’s time to update the system. After the update, the downloaded software packages can be deleted from the cache. This saves a bit of storage space.
-
-```
-dnf update
-dnf clean all
-```
-
-:herb: My old Windows trauma now suggests restarting the server.<br>
 
 ### What's missing?
 Now it's time to install the following:<br>

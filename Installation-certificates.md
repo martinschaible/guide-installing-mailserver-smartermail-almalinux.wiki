@@ -4,6 +4,8 @@ The goal is to store all necessary certificates in a **central location** on the
 
 I use the folder `/etc/ssl/certs` as the base folder.
 
-Then I create a folder using certificates. For example: *star.mydomain.ch* for a wildcard certificate or simply *mydomain.ch* for a regular certificate.
+Then I create a folder using certificates. For example:<br>
+:small_blue_diamond: *star.mydomain.ch* for a wildcard certificate or<br>
+:small_blue_diamond: simply *mydomain.ch* for a regular certificate.<br>
 
 :point_right: A wildcard certificate is best suited for a mail server.

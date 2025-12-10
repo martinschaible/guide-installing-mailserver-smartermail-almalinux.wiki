@@ -9,3 +9,10 @@ Then I create a folder using certificates. For example:<br>
 :small_blue_diamond: simply *mydomain.ch* for a regular certificate.<br>
 
 :point_right: A wildcard certificate is best suited for a mail server.
+
+We need this certificate for:
+
+- Default Website
+- SmarterMail
+- WebMail proxy
+- Rspamd proxy

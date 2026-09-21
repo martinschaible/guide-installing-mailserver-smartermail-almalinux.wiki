@@ -177,7 +177,7 @@ Using the default domain, we can perform some tests to ensure that nginx is well
 ## Links
 :link: [Pre-defined DHE groups](https://github.com/internetstandards/dhe_groups)<br>
 :link: [Mapping OpenSSL Cipher Suite Names to RFC Names](https://wildwolf.name/mapping-openssl-cipher-suite-names-to-rfc-names/)<br>
-:link: [moz://a SSL Configuration Generator](https://ssl-config.mozilla.org/#server=nginx&version=1.27.3&config=intermediate&openssl=3.4.0&guideline=5.7)<br>
+:link: [moz://a SSL Configuration Generator](https://configurator.tlsref.org/#server=nginx&version=1.27.3&config=modern&openssl=4.0.1&hsts&guideline=6.0)<br>
 :link: [Nginx Web Server / Directory Structure](https://wiki.debian.org/Nginx/DirectoryStructure)<br><br>
 
 :link: [SmarterTools: Configure an Alternative Linux Web Server](https://portal.smartertools.com/kb/a3652/configure-an-alternative-linux-web-server-for-smartermail.aspx?KBSearchID=946437)<br>

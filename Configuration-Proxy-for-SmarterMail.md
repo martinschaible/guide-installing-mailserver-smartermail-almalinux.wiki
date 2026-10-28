@@ -124,12 +124,12 @@ I'm creating the folder `domains` folder because that's how our **DirectAdmin co
 
 To avoid a **certificate chain** error, the certificate must be merged with the **intermediate and root Certificate**:
 
-:white_check_mark: Linux:
+:small_blue_diamond: Linux:
 
 ```bash
 awk 1 star.mydomain.ch.crt star.mydomain.ch.ca-bundle > star.mydomain.ch.bundle.crt
 ```
-:white_check_mark: Windows:
+:small_blue_diamond: Windows:
 
 ```bash
 Get-Content .\star.mydomain.ch.crt, .\star.mydomain.ch.ca-bundle | Set-Content -Encoding ascii .\star.mydomain.ch.bundle.crt

@@ -128,7 +128,7 @@ server {
     ssl_trusted_certificate /etc/ssl/certs/star.netfusion.ch/star.netfusion.ch.ca-bundle;
     
     # Configure DNS resolver for OCSP 
-    resolver 185.12.66.2 185.12.66.1 valid=60s;
+    resolver 185.12.64.2 185.12.64.1 valid=60s;
     resolver_timeout 10s;
 
     # Enable HSTS (63072000 seconds = 2 Years)

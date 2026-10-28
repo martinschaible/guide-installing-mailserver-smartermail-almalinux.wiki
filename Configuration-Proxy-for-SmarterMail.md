@@ -124,21 +124,15 @@ I'm creating the folder `domains` folder because that's how our **DirectAdmin co
 
 To avoid a **certificate chain** error, the certificate must be merged with the **intermediate and root Certificate**:
 
+:white_check_mark: Linux:
+
+```bash
+awk 1 star.mydomain.ch.crt star.mydomain.ch.ca-bundle > star.mydomain.ch.bundle.crt
 ```
-cat star.mydomain.ch.crt star.mydomain.ch.ca-bundle >> star.mydomain.ch.bundle.crt
-```
+:white_check_mark: Windows:
 
-The cat command is nice, but it doesn't insert a new line between the two certificates.
-
-That's why I prefer to use an editor.
-
-:white_check_mark: Copy the certificate into a new file, `star.mydomain.ch.bundle.crt`.<br>
-:white_check_mark: Open it with the editor and paste the contents of the **intermediate and root Certificate** at the end of the file.<br>
-:white_check_mark: Make sure you insert a line break. It should then look like this:<br>
-
-```
------END CERTIFICATE-----
------BEGIN CERTIFICATE-----
+```bash
+Get-Content .\star.mydomain.ch.crt, .\star.mydomain.ch.ca-bundle | Set-Content -Encoding ascii .\star.mydomain.ch.bundle.crt
 ```
 
 This file is used instead of the certificate file and is entered into the host's configuration file as follows:

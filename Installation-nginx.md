@@ -67,7 +67,7 @@ There are separate folders for the configuration of websites: The folder `etc/ng
 
 To make a website available, or enable it, create a symbolic link in the folder `etc/nginx/sites-available` that points to the server block's configuration file.
 
-It's a bit odd that, unlike other distributions, AlmaLinux does not know the folder `etc/nginx/sites-available`. Therefore, we create the `/etc/nginx/conf.d/sites-available.conf` file with the following content:
+It's a bit odd that, unlike other distributions, AlmaLinux does not know the folder `etc/nginx/sites-enabled`. Therefore, we create the `/etc/nginx/conf.d/sites-enabled.conf` file with the following content:
 
 ```
 # Load configuration files for any server blocks.

@@ -65,7 +65,7 @@ We already know the folder `/etc/nginx/conf.d`. Typically, we store everything r
 
 There are separate folders for the configuration of websites: The folder `etc/nginx/sites-available` stores the configuration files for each website. This is often referred to as a "server block." nginx **does not know this folder**, which is correct.
 
-To make a website available, or enable it, create a symbolic link in the folder `etc/nginx/sites-available` that points to the server block's configuration file.
+To make a website available, or enable it, create a symbolic link in the folder `etc/nginx/sites-enabled` that points to the server block's configuration file.
 
 It's a bit odd that, unlike other distributions, AlmaLinux does not know the folder `etc/nginx/sites-enabled`. Therefore, we create the `/etc/nginx/conf.d/sites-enabled.conf` file with the following content:
 
